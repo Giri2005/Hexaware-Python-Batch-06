@@ -1,0 +1,244 @@
+Agile	
+ 
+"Agile Overview
+Introduction to SDLC
+Types of Model in SDLC
+Traditional Methodologies
+UPDATED: Agile Manifesto - 4 values and 12 principles
+Agile vs Waterfall - when each is appropriate, with two short case scenarios the trainees judge themselves
+Interview drill: every trainee explains Agile in 2 minutes and is scored on clarity"
+ 
+Scrum - Roles, Events & Artifacts
+"UPDATED (replaces generic 'Knowing Scrum'):
+Empirical process control - transparency, inspection, adaptation
+Roles: Product Owner, Scrum Master, Developers - responsibilities and anti-patterns
+Events/Ceremonies: Sprint, Sprint Planning, Daily Stand-up, Sprint Review, Sprint Retrospective, Backlog Refinement - purpose, timebox, participants and output of each
+Artifacts: Product Backlog, Sprint Backlog, Increment
+Sprint and Sprint Goal; Product Backlog vs Sprint Backlog compared side by side
+Impediments - how they are raised, logged and removed
+Velocity and the sprint burndown chart
+JIRA (Industry-Standard Tool) - hands-on: trainees create the project, board, epics and story states themselves
+Interview drill: role-play PO / Scrum Master / Developer question sets"
+ 
+User Stories, Backlog & Estimation (Workshop)
+"NEW - hands-on workshop, trainees produce every artifact themselves:
+Write the Product Vision statement for the capstone
+Build the Product Backlog from the Day 2 problem statement and raw business requirements
+Break Epics into Features and User Stories
+User story format: As a <role>, I want <goal>, so that <benefit>
+INVEST criteria applied to every story written; rewrite the weak ones
+Write Acceptance Criteria in Given / When / Then form
+Definition of Ready (DoR) and Definition of Done (DoD) - the team writes and agrees its own
+Backlog prioritisation (business value vs effort / MoSCoW)
+Story Points vs hours; Fibonacci scale and choosing a reference story
+Planning Poker - full facilitated round on 8-10 capstone stories, including discussion of outliers"
+
+--------------------
+Python Foundation Training – Capstone Project
+Project Name: Training Management System (TMS)
+1. Project Overview
+The objective of this capstone project is to design and plan a Training Management System (TMS) 
+that helps training organisations manage learners, courses, batches, trainers, enrollments, attendance and assessment scores. 
+Throughout the training, we will build this project step by step, applying Python programming, Data Structures, Algorithms, 
+Agile methodology and JIRA.
+
+Note: The initial phase focuses on Python algorithms and data structures. Database integration and complete application 
+development are not part of the current Phase 0 deliverables.
+
+2. Capstone Progress and Activities
+Day 1 – Phase 0: Problem Framing (Part 1)
+Technology: Python
+Activities:
+Implement Linear Search and Binary Search.
+Implement sorting algorithms.
+Identify duplicate learner records using Sets.
+Process learner records and assessment scores.
+Analyse time and space complexity.
+Deliverables:
+Working Python implementations.
+Lab solutions.
+Complexity justification note.
+Day 2 – Phase 0: Problem Framing (Part 2)
+Technology: Python
+Activities:
+Implement Binary Search Tree (BST).
+Perform Inorder, Preorder and Postorder traversals.
+Implement hashing and dictionary operations.
+Represent course prerequisites using graphs.
+Implement BFS and DFS.
+Practise Two-Pointer and Sliding Window techniques.
+Business Problem Analysis:
+Identify the following TMS entities:
+Learner
+Course
+Batch
+Trainer
+Enrollment
+Attendance
+Assessment_Score
+Prepare an algorithm and data-structure decision table for the major TMS operations.
+Deliverables:
+TMS business problem statement.
+Entity list.
+Algorithm/Data Structure decision table.
+Day 3 – Capstone Sprint 0: Planning (Part 1)
+Technology: Agile, Scrum and JIRA
+Objective: Convert the TMS business requirements into a prioritised and estimated Product Backlog.
+Activities:
+Write the Product Vision statement.
+Create the Product Backlog using the Day 2 problem statement.
+Identify Epics and Features.
+Break Epics into User Stories.
+Write User Stories using:
+As a [role], I want [goal], so that [benefit].
+Apply INVEST criteria to user stories.
+Write Acceptance Criteria using Given/When/Then.
+Define and agree on Definition of Ready (DoR) and Definition of Done (DoD).
+Prioritise backlog items using MoSCoW.
+Estimate stories using Fibonacci Story Points.
+Participate in Planning Poker.
+Create the TMS Scrum project and publish the backlog on the JIRA board.
+Deliverable:
+TMS Product Vision.
+Prioritised Product Backlog.
+Epics, Features and User Stories.
+Acceptance Criteria.
+DoR and DoD.
+Story Point estimates.
+Live JIRA board.
+3. Suggested TMS Functional Modules
+The following modules will help organise the project requirements:
+Epic	Functional Area
+Learner Management	Register, search and update learner details
+Course Management	Manage courses and categories
+Batch Management	Create batches and assign trainers
+Enrollment Management	Enroll learners into courses and batches
+Attendance Management	Record and track daily attendance
+Assessment Management	Record scores and generate performance reports
+These modules will be used to create Features and User Stories during the Day 3 workshop.
+4. Expected Capstone Outcome by End of Day 3
+By the end of Day 3, each candidate/team should have:
+Completed the Python algorithm and data-structure exercises from Days 1 and 2.
+Defined the TMS business problem and entities.
+Prepared the algorithm/data-structure decision table.
+Created the TMS Product Vision.
+Created and prioritised the Product Backlog.
+Written User Stories and Acceptance Criteria.
+Defined DoR and DoD.
+Estimated stories using Story Points.
+Published the backlog on a JIRA Scrum board.
+Important: The objective is to understand how a real-world software project moves from 
+problem identification and technical analysis to Agile planning. We will use the same 
+TMS project throughout the capstone activities.
+------------------------
+
+Candidate Task: TMS – Agile & Scrum
+Duration: 20 Minutes
+Scenario: You are part of an Agile development team building a Training Management System (TMS).
+The system should support learner registration, course management, enrollment, attendance tracking and report generation.
+Tasks
+Identify any 2 Epics for the TMS.
+Write 3 User Stories using this format:
+As a [role], I want [functionality], so that [benefit].
+Write at least 2 Acceptance Criteria for each user story using Given–When–Then.
+Prioritise your user stories using MoSCoW:
+Must Have
+Should Have
+Could Have
+Won't Have
+Estimate each user story using Fibonacci Story Points (1, 2, 3, 5, 8).
+Define one Sprint Goal for your team.
+Submission
+Submit your work in a document or JIRA board.
+Be prepared to explain your prioritisation and estimation decisions.
+
+-------------------
+JIRA (Industry-Standard Tool) - hands-on: trainees create the project, board, epics and story states themselves
+Interview drill: role-play PO / Scrum Master / Developer question sets"
+ 
+User Stories, Backlog & Estimation (Workshop)
+"NEW - hands-on workshop, trainees produce every artifact themselves:
+Write the Product Vision statement for the capstone
+Build the Product Backlog from the Day 2 problem statement and raw business requirements
+Break Epics into Features and User Stories
+User story format: As a <role>, I want <goal>, so that <benefit>
+INVEST criteria applied to every story written; rewrite the weak ones
+Write Acceptance Criteria in Given / When / Then form
+Definition of Ready (DoR) and Definition of Done (DoD) - the team writes and agrees its own
+Backlog prioritisation (business value vs effort / MoSCoW)
+Story Points vs hours; Fibonacci scale and choosing a reference story
+Planning Poker - full facilitated round on 8-10 capstone stories, including discussion of outliers"
+
+-------------
+Task: Product Backlog
+1. Write a one-sentence Product Vision for TMS.
+2. Create at least 3 User Stories using:
+ 
+   *As a [role], I want [goal], so that [benefit].*
+ 
+3. Add at least 2 Acceptance Criteria to each story using Given–When–Then.
+4. Review your stories against INVEST criteria and improve any weak stories.
+
+------------
+Day 3 – Homework Assignment
+Capstone Sprint 0: Planning, Part 1
+Project: Training Management System (TMS)
+Tools: JIRA + Scrum
+Task 1: Epic Breakdown and User Stories
+Break the following two Epics into User Stories:
+Enrollment Management
+Attendance Management
+For each Epic:
+Create at least 3 User Stories.
+Follow the format:
+As a [role], I want [goal], so that [benefit].
+Write at least 2 Acceptance Criteria for each story using Given–When–Then.
+Validate every story using INVEST criteria.
+Assign a MoSCoW priority.
+Estimate each story using Fibonacci Story Points (1, 2, 3, 5 or 8).
+Task 2: JIRA Hands-on
+Publish your work on the TMS JIRA board.
+Requirements:
+Create both Epics.
+Link the relevant User Stories to each Epic.
+Add Acceptance Criteria in the Description field.
+Set priority and story-point estimates.
+Ensure all stories are visible on the JIRA backlog.
+Task 3: Scrum Knowledge Assessment
+Prepare for a 15-question MCQ assessment covering:
+Scrum roles and responsibilities.
+Scrum events and ceremonies.
+Scrum artifacts and commitments.
+Sprint and Sprint Goal.
+Story Points and Fibonacci scale.
+Velocity and Sprint Burndown.
+Definition of Done (DoD) vs Definition of Ready (DoR).
+Product Backlog vs Sprint Backlog.
+Task 4: Team Agreements
+Document the following for your TMS project:
+At least 3 Definition of Ready (DoR) criteria.
+At least 3 Definition of Done (DoD) criteria.
+One clear Sprint Goal.
+Submission Checklist
+Submission: Share your JIRA project/board link with your trainer.
+Evaluation Criteria:
+Quality of Product Vision and Backlog.
+Clarity and completeness of User Stories.
+Quality of Acceptance Criteria.
+Correct use of DoR and DoD.
+Prioritisation and estimation justification.
+Proper JIRA organisation and linking.
+Note: No separate coding assignment is required. Focus on Scrum artifacts, backlog quality and Planning Poker concepts.
+All work published on the JIRA board.
+Sprint Goal defined.
+DoR and DoD documented.
+Fibonacci Story Points assigned.
+MoSCoW priorities assigned.
+INVEST criteria reviewed.
+Minimum 12 Acceptance Criteria written.
+Minimum 6 User Stories created.
+Attendance Management Epic created.
+Enrollment Management Epic created.
+ 
+ ----------------
+ 

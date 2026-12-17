@@ -1,0 +1,102 @@
+CAPSTONE ASSIGNMENT – PROBLEM FRAMING
+TRAINING MANAGEMENT SYSTEM (TMS)
+============================================================
+
+1. BUSINESS PROBLEM STATEMENT
+------------------------------------------------------------
+
+A training institute requires a centralized Training Management
+System (TMS) to manage its learners, courses, batches, trainers,
+enrollments, attendance, and assessment scores.
+
+The system should simplify training administration, support
+efficient learner and course information retrieval, manage
+course prerequisites, prevent duplicate enrollments, monitor
+attendance, and help evaluate learner performance.
+
+Suitable Python data structures and algorithms will be selected
+to organize, search, and process the information efficiently.
+
+
+2. ENTITY LIST
+------------------------------------------------------------
+
+1. Learner
+   Purpose: Stores learner details such as learner ID, name,
+   email, and contact information.
+
+2. Course
+   Purpose: Stores course details such as course ID, course
+   name, category, and prerequisites.
+
+3. Batch
+   Purpose: Manages training batches, including batch ID,
+   course, schedule, and duration.
+
+4. Trainer
+   Purpose: Maintains trainer details such as trainer ID,
+   name, and area of expertise.
+
+5. Enrollment
+   Purpose: Records the association between learners and
+   batches in which they are enrolled.
+
+6. Attendance
+   Purpose: Tracks learner attendance for scheduled training
+   sessions.
+
+7. Assessment_Score
+   Purpose: Stores learner assessment details and scores for
+   evaluating performance.
+
+
+3. ALGORITHM / DATA STRUCTURE DECISION TABLE
+------------------------------------------------------------
+
+1. Operation: Search learner
+   Data Structure / Algorithm: Python Dictionary (dict)
+   Reason: Provides fast average-case lookup using a learner ID
+   as the key.
+
+2. Operation: Course category management
+   Data Structure / Algorithm: Binary Search Tree (BST)
+   Reason: Organizes course categories to support searching
+   and insertion.
+
+3. Operation: Course prerequisites
+   Data Structure / Algorithm: Graph
+   Reason: Represents prerequisite relationships and
+   dependencies between courses.
+
+4. Operation: Duplicate enrollment detection
+   Data Structure / Algorithm: Python Set (set)
+   Reason: Maintains unique enrollment identifiers and helps
+   detect duplicate enrollments.
+
+5. Operation: Rolling attendance average
+   Data Structure / Algorithm: Sliding Window Technique
+   Reason: Calculates attendance averages over a fixed-size
+   range of sessions.
+
+6. Operation: Find a pair of scores
+   Data Structure / Algorithm: Two-Pointer Technique
+   Reason: Finds a pair of scores matching a target value
+   efficiently when the score list is sorted.
+
+
+4. SUBMISSION DELIVERABLES
+------------------------------------------------------------
+
+[1] Business Problem Statement
+[2] Entity List
+[3] Algorithm / Data Structure Decision Table
+
+
+CAPSTONE STATUS
+------------------------------------------------------------
+
+Phase 0 – Part 2: Problem Framing Complete
+Technology: Python (Data Structures and Algorithm Level)
+
+============================================================
+END OF SUBMISSION

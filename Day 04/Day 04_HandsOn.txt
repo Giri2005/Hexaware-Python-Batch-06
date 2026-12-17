@@ -1,0 +1,561 @@
+TRAINING MANAGEMENT SYSTEM (TMS) AGILE SCRUM – PRACTICAL EXERCISE REPORT
+JIRA BACKLOG AND SPRINT PLANNING Team 4
+
+Project: Training Management System (TMS) Methodology: Agile Scrum
+Project Management Tool: JIRA Exercise Duration: 60 Minutes
+
+============================================================ 
+1. PROJECT OVERVIEW 
+============================================================
+
+The Training Management System (TMS) is a proposed centralised
+application for managing the training activities of a training
+institute. It is intended to bring learner, course, batch, trainer,
+enrollment, attendance and assessment information into one organised
+system.
+
+The practical exercise focuses on requirement analysis, Agile artefacts,
+Product Backlog creation, User Stories, acceptance criteria, estimation
+and Sprint planning. Coding is not required for this exercise.
+
+============================================================ 
+2. BUSINESS PROBLEM STATEMENT
+============================================================
+
+The training institute currently manages its training operations using
+spreadsheets, emails and manual records. This creates several problems:
+
+1.  Learner information is stored in multiple spreadsheets.
+2.  Course details are difficult to track and update.
+3.  Learners are enrolled manually into courses and batches.
+4.  Duplicate enrollments may occur.
+5.  Trainers maintain attendance records manually.
+6.  Assessment scores are stored separately.
+7.  Preparing learner performance and attendance reports takes time.
+8.  Administrators do not have a centralised view of training
+    activities.
+
+The institute needs a centralised Training Management System to simplify
+these activities, improve data consistency and reduce manual work.
+
+============================================================ 
+3. TARGET USERS 
+============================================================
+
+1.  Administrator: Manages learners, courses, trainers, batches and
+    enrollments, and monitors overall training activities.
+
+2.  Trainer: Manages assigned training activities, records attendance
+    and assessment scores, and monitors learner performance.
+
+3.  Learner: Views relevant course, batch, enrollment, attendance and
+    assessment information.
+
+============================================================ 
+4. BUSINESS OBJECTIVES AND EXPECTED BENEFITS
+============================================================
+
+Business objectives: - Centralise training-related information. - Manage
+learner and course details. - Organise batches and trainer
+assignments. - Manage learner enrollments. - Record and monitor
+attendance. - Record assessment scores. - Support reporting and
+analytics.
+
+Expected benefits: - Reduced dependence on separate spreadsheets. -
+Fewer duplicate and inconsistent records. - Easier access to training
+information. - Improved visibility of learner progress. - Reduced
+administrative effort. - Better support for training decisions.
+
+============================================================ 
+5. PRODUCT VISION 
+============================================================
+
+To develop a centralised and user-friendly Training Management System
+that enables administrators, trainers and learners to manage training
+activities efficiently, maintain accurate records and track learner
+progress from enrollment to assessment.
+
+============================================================ 
+6. JIRA PROJECT AND BACKLOG STRUCTURE
+============================================================
+
+JIRA project: - Project key: TMS - Project type/template: Team-managed
+Scrum (as previously reported) - Backlog/board: TMS Scrum backlog -
+Project URL:
+https://giridhanu2005.atlassian.net/jira/software/projects/TMS/boards/2/backlog
+
+The project is being managed using a Scrum backlog. Some issues are in
+the Product Backlog (PB) and others are in the Sprint Backlog (SB).
+
+IMPORTANT VERIFICATION NOTE: The JIRA project itself was not accessible
+for independent inspection during preparation of this report. The
+following structure is based on the user’s confirmations in the
+conversation. Exact issue titles, Epic links, Sprint assignment and
+saved field values should be checked in the live JIRA project before
+submission.
+
+Confirmed by the user: - Four Epics existed before the final Epic was
+added. - Each of those four Epics had two Stories, two Tasks and one
+Bug. - A fifth Epic, Assessment Management, was created. - Two Stories
+were created under Assessment Management. - Story Points were assigned
+to the ten Stories using the suggested Fibonacci estimates. - Some
+issues are in PB and others in SB.
+
+Epic names known from the work: 1. Learner Management 2. Course
+Management 3. Enrollment Management 4. Existing fourth Epic – confirm
+its exact name in JIRA. 5. Assessment Management
+
+Backlog counts based on the user’s description: - Epics: 5 - User
+Stories: 10 (8 under the original four Epics and 2 under Assessment
+Management) - Tasks: 8 (reported under the original four Epics) - Bugs:
+4 (reported under the original four Epics)
+
+Tasks and Bugs are separate issue types. They do not count towards the
+minimum requirement of ten User Stories.
+
+============================================================ 
+7. USER STORIES AND ACCEPTANCE CRITERIA
+============================================================
+
+The exercise requires at least ten User Stories and at least two
+Acceptance Criteria for every Story.
+
+The following ten functional areas and estimates were discussed as a
+working reference. The first eight descriptions are suggested functional
+labels based on the TMS requirements; they are NOT verified exact JIRA
+issue titles. Replace or align them with the actual Story titles shown
+in JIRA before submission.
+
+A. LEARNER MANAGEMENT Suggested Story: Manage Learner Details User
+Story: As an administrator, I want to manage learner details so that
+learner information is maintained in one place.
+
+Acceptance Criteria: 1. Given an administrator is logged in, when valid
+learner details are submitted, then the system should save the learner
+record. 2. Given required learner details are missing, when the
+administrator submits the form, then the system should display
+validation messages.
+
+Suggested estimate: 3 Story Points.
+
+B. COURSE MANAGEMENT Suggested Story: Manage Course Details User Story:
+As an administrator, I want to manage course details so that the
+institute can maintain accurate course information.
+
+Acceptance Criteria: 1. Given an administrator is logged in, when valid
+course details are submitted, then the system should save the course. 2.
+Given mandatory course information is missing, when the form is
+submitted, then the system should request the missing information.
+
+Suggested estimate: 3 Story Points.
+
+C. TRAINER MANAGEMENT Suggested Story: Manage Trainer Details User
+Story: As an administrator, I want to manage trainer details so that
+trainer information can be maintained and assigned appropriately.
+
+Acceptance Criteria: 1. Given an administrator is logged in, when valid
+trainer details are entered, then the system should save the trainer
+record. 2. Given required trainer details are missing, when the record
+is submitted, then the system should show a validation message.
+
+Suggested estimate: 2 Story Points.
+
+D. BATCH MANAGEMENT Suggested Story: Create and Manage Batches User
+Story: As an administrator, I want to create and manage training batches
+so that learners can be organised into suitable training groups.
+
+Acceptance Criteria: 1. Given valid batch details are entered, when the
+administrator creates a batch, then the system should save the batch. 2.
+Given a batch is created, when the administrator views batch details,
+then the system should display its course and assigned trainer
+information where available.
+
+Suggested estimate: 5 Story Points.
+
+E. ENROLLMENT MANAGEMENT Suggested Story: Manage Learner Enrollment User
+Story: As an administrator, I want to enroll learners into courses or
+batches so that learner participation can be tracked.
+
+Acceptance Criteria: 1. Given a learner and an available course or batch
+are selected, when the administrator confirms enrollment, then the
+system should save the enrollment. 2. Given the selected learner is
+already enrolled in the same course or batch under the applicable
+enrollment rules, when another enrollment is attempted, then the system
+should prevent a duplicate entry.
+
+Suggested estimate: 5 Story Points.
+
+F. ENROLLMENT VALIDATION Suggested Story: Prevent Duplicate Enrollment
+User Story: As an administrator, I want the system to detect duplicate
+enrollments so that the same learner is not registered more than once
+for the same course or batch.
+
+Acceptance Criteria: 1. Given a learner is already enrolled in a course,
+when the same learner is submitted for the same course again, then the
+system should identify the existing enrollment. 2. Given a duplicate
+enrollment is detected, when the administrator attempts to save it, then
+the system should display a clear message and prevent the duplicate
+record.
+
+Suggested estimate: 3 Story Points.
+
+G. ATTENDANCE MANAGEMENT Suggested Story: Record Attendance User Story:
+As a trainer, I want to record learner attendance so that participation
+in training sessions can be monitored.
+
+Acceptance Criteria: 1. Given a trainer selects an assigned batch and
+session, when attendance is submitted for learners, then the system
+should save the attendance records. 2. Given attendance is already
+recorded for the same learner and session, when another entry is
+attempted, then the system should prevent an unintended duplicate
+attendance record.
+
+Suggested estimate: 3 Story Points.
+
+H. ATTENDANCE RECORDS Suggested Story: View Attendance Records User
+Story: As an administrator or trainer, I want to view learner attendance
+records so that attendance can be monitored.
+
+Acceptance Criteria: 1. Given an authorised user selects a learner, when
+attendance records are opened, then the system should display the
+available attendance history. 2. Given no attendance records are
+available, when the user opens the attendance history, then the system
+should display an appropriate message.
+
+Suggested estimate: 2 Story Points.
+
+I. ASSESSMENT MANAGEMENT – STORY 1 JIRA Story summary created: Record
+Learner Assessment Scores
+
+User Story: As a trainer, I want to record learner assessment scores so
+that I can evaluate their performance.
+
+Acceptance Criteria: 1. Given a trainer is logged in, when they enter a
+learner’s assessment score, then the system should save the score. 2.
+Given a score is entered, when it exceeds the maximum allowed marks or
+is negative, then the system should display a validation error.
+
+Suggested estimate: 3 Story Points. Suggested MoSCoW priority: Must
+Have.
+
+J. ASSESSMENT MANAGEMENT – STORY 2 JIRA Story summary created: View
+Learner Assessment Results
+
+User Story: As a learner, I want to view my assessment results so that I
+can understand my learning progress.
+
+Acceptance Criteria: 1. Given a learner is logged in, when they open
+their assessment results, then the system should display their
+assessment scores. 2. Given a learner has no assessment records, when
+they open the results page, then the system should display an
+appropriate message.
+
+Suggested estimate: 2 Story Points. Suggested MoSCoW priority: Should
+Have.
+
+IMPORTANT: The above first eight Stories are a suggested documentation
+mapping, not a verified transcription of the existing JIRA issues.
+Confirm their actual titles and acceptance criteria in JIRA. The two
+Assessment Management Stories and their acceptance criteria were
+specifically prepared in this conversation and the user confirmed
+creating them.
+
+============================================================ 
+8. INVEST REVIEW 
+============================================================
+
+INVEST is a checklist for evaluating the quality of User Stories.
+
+I – Independent: The Story should be as independent as reasonably
+possible from other Stories.
+
+N – Negotiable: The Story describes the required outcome and leaves room
+for discussion about implementation.
+
+V – Valuable: The Story should provide value to a user or the business.
+
+E – Estimable: The Developers should understand the Story sufficiently
+to estimate it.
+
+S – Small: The Story should be small enough to complete within a Sprint.
+
+T – Testable: The Story should have clear Acceptance Criteria that can
+be verified.
+
+Review approach for TMS: - Learner, course, trainer, batch, enrollment,
+attendance and assessment functions should be split into manageable
+Stories. - Each Story should describe one clear user outcome. -
+Acceptance Criteria should make the expected behaviour testable. -
+Stories with unclear business rules or dependencies should be clarified
+before Sprint selection.
+
+Status: INVEST was discussed and existing Stories were previously
+reviewed at a high level. A final written INVEST checklist for all ten
+exact JIRA Stories still needs to be completed and verified.
+
+============================================================ 
+9. MOSCOW PRIORITISATION
+============================================================
+
+MoSCoW categories: - Must Have: Essential for the planned release. -
+Should Have: Important, but not essential for the first release. - Could
+Have: Useful enhancement that can be considered later. - Won’t Have
+(this time): Not planned for the current release.
+
+Suggested priorities discussed: - Manage Learner Details – Must Have. -
+Manage Course Details – Must Have. - Manage Trainer Details – Must
+Have. - Create and Manage Batches – Must Have. - Manage Learner
+Enrollment – Must Have. - Prevent Duplicate Enrollment – Must Have. -
+Record Attendance – Must Have. - View Attendance Records – Should
+Have. - Record Learner Assessment Scores – Must Have. - View Learner
+Assessment Results – Should Have.
+
+Status: MoSCoW was intentionally skipped in the JIRA issue fields
+because the user reported there was no dedicated MoSCoW field. The
+suggested priorities can be retained in this report or a separate
+backlog spreadsheet. They are recommendations and should be agreed by
+the Product Owner/team.
+
+============================================================ 
+10. FIBONACCI STORY POINT ESTIMATION
+============================================================
+
+The Fibonacci values used in this exercise are: 1, 2, 3, 5 and 8.
+
+General interpretation: - 1: Very small effort. - 2: Small effort. - 3:
+Medium effort. - 5: Larger or more complex effort. - 8: Very complex
+effort; consider splitting if appropriate.
+
+Suggested Story Point estimates discussed:
+
+1.  Manage Learner Details – 3
+2.  Manage Course Details – 3
+3.  Manage Trainer Details – 2
+4.  Create and Manage Batches – 5
+5.  Manage Learner Enrollment – 5
+6.  Prevent Duplicate Enrollment – 3
+7.  Record Attendance – 3
+8.  View Attendance Records – 2
+9.  Record Learner Assessment Scores – 3
+10. View Learner Assessment Results – 2
+
+Total suggested estimate: 31 Story Points.
+
+Status: The user confirmed that Story Points were assigned in JIRA. The
+above values are the suggested estimates from the discussion. Confirm
+that the saved values match the table. Story Points should represent the
+team’s shared estimate, not an individual commitment.
+
+============================================================ 
+11. DEFINITION OF READY (DoR)
+============================================================
+
+A User Story is Ready when:
+
+1.  It has a clear title and description.
+2.  It follows the As a / I want / So that format.
+3.  Acceptance Criteria are clearly defined.
+4.  Business value is understood.
+5.  Dependencies and requirements are identified.
+6.  The Story has been estimated by the Developers.
+7.  The Developers understand the expected outcome.
+
+Example: The Manage Learner Details Story is Ready when its
+requirements, Acceptance Criteria, dependencies and estimated effort are
+clear to the Developers.
+
+Status: DoR content was prepared in the conversation. The user intended
+to save it in exercise documentation. Its presence in JIRA or a separate
+submission file should be verified.
+
+============================================================ 
+12. DEFINITION OF DONE (DoD)
+============================================================
+
+Recommended Definition of Done for TMS:
+
+A User Story is Done when:
+
+1.  All agreed Acceptance Criteria are satisfied.
+2.  The implementation is completed according to the team’s standards.
+3.  Relevant unit tests are completed and pass.
+4.  Integration tests are completed where applicable.
+5.  Code is reviewed and approved according to the team’s process.
+6.  No known critical defects remain.
+7.  Required documentation is updated.
+8.  The work is integrated into the agreed project branch/build.
+9.  The completed Increment meets the team’s quality requirements.
+
+Note: This is a proposed DoD for the project planning exercise. Since
+coding is not required in this practical exercise, these are planned
+quality conditions, not evidence that implementation or testing has
+occurred.
+
+Status: A final DoD has not yet been confirmed as completed.
+
+============================================================ 
+13. SPRINT 1 PLANNING 
+============================================================
+
+Proposed Sprint 1 Goal:
+
+Establish the database foundation for the Training Management System
+using SQL Server and MongoDB, including the required data models,
+relationships, collections and basic database operations.
+
+Potential Sprint 1 deliverables: - Identify the data required for the
+TMS modules. - Design the relational database structure in SQL Server. -
+Identify suitable document-oriented data for MongoDB. - Define tables,
+collections and relationships. - Identify primary keys and foreign keys
+where applicable. - Plan basic create, read, update and delete
+operations. - Define data validation and connectivity checks.
+
+Important: The use of SQL Server and MongoDB was the proposed Sprint 1
+direction from the earlier planning discussion. The Developers should
+validate whether both databases are necessary and agree on which data
+belongs in each database. Avoid unnecessary duplication.
+
+Sprint Backlog: - Some JIRA issues are reported to be in the Sprint
+Backlog (SB). - Other issues remain in the Product Backlog (PB). - The
+exact Sprint name, Sprint dates, committed Stories and total Sprint
+scope were not confirmed in this conversation.
+
+Before submission, verify that the selected Sprint Backlog Stories
+support the Sprint Goal and that the Developers agree to the scope.
+
+============================================================ 
+14. TECHNICAL TASK BREAKDOWN – PROPOSED
+============================================================
+
+The following are example technical tasks for the proposed database
+foundation Sprint. They are planning suggestions, not confirmed
+completed tasks.
+
+1.  Review TMS entities and data requirements.
+2.  Identify relationships among Learner, Course, Batch, Trainer,
+    Enrollment, Attendance and Assessment Score.
+3.  Design the SQL Server database schema.
+4.  Define tables, columns, primary keys and foreign keys.
+5.  Identify data suitable for MongoDB documents and collections.
+6.  Design MongoDB document structures.
+7.  Plan database connectivity.
+8.  Plan basic CRUD operations.
+9.  Define validation rules and test scenarios.
+10. Review the database design with the Developers.
+
+The team should create and link only the technical tasks that are
+actually selected for Sprint 1 in JIRA.
+
+============================================================ 
+15. SCRUM ROLES AND RESPONSIBILITIES
+============================================================
+
+Team 4 roles previously provided:
+
+Product Owner (PO): Giri N - Communicates product vision and business
+requirements. - Owns and orders the Product Backlog. - Clarifies User
+Stories and Acceptance Criteria. - Helps maximise product value.
+
+Scrum Master (SM): Subash M - Facilitates Scrum events. - Helps the team
+understand and follow Scrum. - Helps address impediments. - Supports
+team effectiveness.
+
+Developers: - Kirthika S - Arunaprabha
+
+Developer responsibilities: - Estimate and plan the work. - Decide how
+to build the Increment. - Create and adapt the Sprint Backlog plan. -
+Maintain quality and meet the Definition of Done.
+
+============================================================ 
+16.DISCUSSION QUESTIONS – SUGGESTED ANSWERS
+============================================================
+
+Q1. Why does the institute need a TMS? Answer: The institute needs a TMS
+to replace scattered spreadsheets and manual records with a centralised
+system. It can reduce duplicate data, simplify training administration
+and improve tracking of learner progress.
+
+Q2. Who are the main users? Answer: The main users are Administrators,
+Trainers and Learners.
+
+Q3. Which features are most important for the first release? Answer:
+Learner Management, Course Management, Batch Management, Enrollment
+Management and Attendance Management are important foundations.
+Assessment and reporting features can be prioritised based on business
+needs and release scope.
+
+Q4. How would you prevent duplicate enrollment? Answer: Before saving an
+enrollment, the system should check whether the learner is already
+enrolled in the same course or batch according to the business rules. If
+a duplicate exists, it should reject the new entry and show a clear
+message. A database uniqueness constraint can provide an additional
+safeguard.
+
+Q5. How would you track learner attendance? Answer: A trainer selects
+the batch and session, records each learner as present or absent, and
+saves the attendance. The system stores the record so authorised users
+can view attendance history and reports.
+
+Q6. How would Agile help deliver this application incrementally? Answer:
+Agile divides development into short Sprints. The team can deliver and
+review important features in smaller increments, collect stakeholder
+feedback and adjust the Product Backlog as requirements change.
+
+============================================================ 
+17. WORK COMPLETED AND REMAINING
+============================================================
+
+Completed or confirmed by the user: - TMS JIRA project and Scrum backlog
+are in use. - Four initial Epics were present. - Each of the four
+initial Epics reportedly had two Stories, two Tasks and one Bug. -
+Assessment Management Epic was created as the fifth Epic. - Two
+Assessment Management Stories were created. - The user confirmed
+assigning Story Points to the ten Stories. - Some issues are in Product
+Backlog and some are in Sprint Backlog. - Product problem, target users
+and Product Vision were prepared. - A proposed Sprint 1 Goal was
+prepared. - PTA Video Meeting and Course Waitlist change scenarios were
+practised in earlier Scrum simulation activities.
+
+Still to complete or verify: 1. Confirm the exact names of all five
+Epics in JIRA. 2. Confirm the exact titles and Epic links of all ten
+Stories. 3. Confirm that every Story has at least two Given–When–Then
+Acceptance Criteria saved in its description or relevant field. 4.
+Confirm the saved Story Point values match the team’s agreed estimates.
+5. Complete a written INVEST review for all ten actual Stories. 6. Keep
+MoSCoW priorities in this report or another document if JIRA has no
+dedicated field. 7. Save/finalise the Definition of Ready. 8. Prepare
+and save the Definition of Done. 9. Confirm the Sprint 1 Goal, Sprint
+dates and committed Sprint Backlog. 10. Create or verify the technical
+task breakdown and links in JIRA. 11. Confirm that the final Product
+Backlog and Sprint Backlog are organised correctly before presenting to
+the trainer.
+
+============================================================ 
+18. FINAL SUBMISSION CHECKLIST
+============================================================
+
+[ ] Product Vision documented. [ ] Business problem and target users
+explained. [ ] At least five Epics available in JIRA. [ ] At least ten
+User Stories available in JIRA. [ ] Every Story has at least two
+Acceptance Criteria. [ ] INVEST review completed for all Stories. [ ]
+MoSCoW priorities documented. [ ] Fibonacci Story Points assigned and
+verified. [ ] Definition of Ready documented. [ ] Definition of Done
+documented. [ ] Sprint 1 Goal finalised. [ ] Sprint Backlog selected and
+verified. [ ] Technical tasks prepared and linked where required. [ ]
+JIRA backlog is ready to present to the trainer.
+
+============================================================ 
+19. CONCLUSION 
+============================================================
+
+The TMS practical exercise applies Agile Scrum concepts to a realistic
+training institute problem. The JIRA project provides a place to
+organise Epics, User Stories, Tasks, Bugs and Sprint work. The
+supporting report documents the business requirements, Product Vision,
+story quality, prioritisation, estimation and Sprint planning.
+
+The project is being planned as an incremental product. The team should
+validate the exact JIRA issue details and complete the remaining Scrum
+planning artefacts before final submission.
+
+END OF REPORT

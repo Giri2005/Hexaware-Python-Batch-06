@@ -1,0 +1,486 @@
+Task 01 - TMS Example – SDLC Phases (Simple One Line)
+SDLC Phase	TMS Example
+1. Planning	Plan to develop a Training Management System to manage learners, courses and attendance.
+2. Requirement Analysis	Gather requirements such as learner registration, course enrollment and attendance tracking.
+3. System Design	Design the TMS architecture, database structure, user interface and system workflow.
+4. Development (Coding)	Develop Python modules for learner management, course management and enrollment.
+5. Testing	Test whether learner registration, enrollment and attendance functions work correctly.
+6. Deployment	Release the completed TMS application for trainers and administrators to use.
+7. Maintenance	Fix bugs, improve performance and add new features based on user feedback.
+
+-----------
+Task 02 - Agile vs Waterfall
+
+Agile Modules
+Development happens in small iterations.
+Requirements can change during development.	
+Testing happens continuously.	
+Customer feedback is collected frequently.	
+Working software is delivered frequently.	
+Flexible and adaptable approach.	
+Suitable for changing requirements.	
+
+Waterfall Model
+Development happens in sequential phases.
+Requirements are usually fixed at the beginning.
+Testing usually happens after development.
+Customer feedback is mainly collected at specific stages.
+Product is generally delivered at the end.
+Structured and planned approach.
+Suitable for stable requirements.
+
+TMS Example:
+- Agile: Develop learner registration first, then course management, followed by attendance and assessment in separate iterations.
+- Waterfall: Complete requirements, design, development, testing and deployment in sequence before delivering the TMS.
+
+--------------
+Task 03 - Breif the above comparison with TMS Cases
+
+1. AGILE VS WATERFALL COMPARISON
+
+1. Development
+   Agile: Develop learner registration first, then course and attendance modules in iterations.
+   Waterfall: Develop the complete TMS through sequential phases.
+
+2. Requirements
+   Agile: Add a new online enrollment feature based on trainer feedback.
+   Waterfall: Finalise all TMS requirements before development begins.
+
+3. Testing
+   Agile: Test learner registration immediately after developing it.
+   Waterfall: Test all TMS modules after completing development.
+
+4. Customer Feedback
+   Agile: Collect feedback from trainers after every Sprint.
+   Waterfall: Collect feedback mainly during planned review stages.
+
+5. Delivery
+   Agile: Release learner and course modules first, followed by other modules.
+   Waterfall: Deliver the complete TMS after all phases are finished.
+
+6. Changes
+   Agile: Easily accommodate changes in attendance requirements.
+   Waterfall: Changes to attendance requirements may affect the completed design and schedule.
+
+7. Documentation
+   Agile: Maintain necessary documentation while focusing on working software.
+   Waterfall: Prepare detailed documentation at each phase.
+
+
+2. REAL-TIME TMS SCENARIOS
+
+Scenario 1: New Requirement
+Agile:
+The organisation requests QR-code attendance. The team adds it to the backlog and develops it in a future Sprint.
+Waterfall:
+The new requirement may require changes to approved requirements and design documents.
+
+Scenario 2: Customer Feedback
+Agile:
+Trainers suggest improving the learner search feature, and the team updates it in the next Sprint.
+Waterfall:
+The team may need to follow a formal change-request process.
+
+Scenario 3: Product Delivery
+Agile:
+Deliver learner registration first, then enrollment, attendance and assessment modules.
+Waterfall:
+Deliver the complete TMS after planning, analysis, design, coding and testing.
+
+3. CONCLUSION
+Agile is suitable when TMS requirements change frequently, whereas Waterfall is suitable 
+when TMS requirements are clear and stable from the beginning.
+
+----------------
+Task 04 - Product Backlog vs Sprint Backlog
+
+TMS CAPSTONE
+
+1. PRODUCT BACKLOG
+
+Definition:
+An ordered list of all features and requirements needed for the Training Management System.
+
+TMS Example:
+- Learner Registration
+- Search Learner
+- Course Management
+- Batch Management
+- Trainer Assignment
+- Enrollment Management
+- Attendance Tracking
+- Assessment Score Management
+
+Responsibility: Product Owner
+
+2. SPRINT BACKLOG
+
+Definition:
+A list of selected Product Backlog items that the team plans to complete during the current Sprint.
+
+TMS Example – Sprint 1:
+- Develop Learner Registration.
+- Implement Learner Search.
+- Validate Learner Details.
+- Test Registration Functionality.
+
+Responsibility: Developers
+
+3. COMPARISON
+
+Product Backlog:
+- Contains all TMS requirements.
+- Covers the entire product.
+- Continuously updated.
+- Managed by Product Owner.
+
+Sprint Backlog:
+- Contains selected Sprint tasks.
+- Focuses on the current Sprint.
+- Updated during the Sprint.
+- Managed by Developers.
+
+4. SIMPLE EXAMPLE
+
+Product Backlog = All TMS modules and features.
+
+Sprint Backlog = Learner Registration and Search selected for Sprint 1.
+
+--------------
+Candidate Task: TMS – Agile & Scrum
+Duration: 20 Minutes
+
+TMS – AGILE & SCRUM CANDIDATE TASK
+
+1. EPICS
+
+Epic 1: Learner Management
+Description: Manage learner registration, search and learner details.
+
+Epic 2: Enrollment and Attendance Management
+Description: Manage course enrollment and track learner attendance.
+
+2. USER STORIES AND ACCEPTANCE CRITERIA
+
+USER STORY 1 – Learner Registration
+
+As an Administrator, I want to register new learners, so that their details can be maintained in the TMS.
+
+Acceptance Criteria:
+
+1. Given valid learner details, When the administrator submits the registration form, Then the learner should be registered successfully.
+
+2. Given incomplete or invalid details, When the administrator submits the form, Then the system should display an error message.
+
+Priority: MUST HAVE
+Story Points: 5
+
+USER STORY 2 – Course Enrollment
+
+As a Trainer, I want to enroll learners into courses, so that they can participate in training programs.
+
+Acceptance Criteria:
+
+1. Given a registered learner and an available course, When the trainer enrolls the learner, Then the enrollment should be recorded successfully.
+
+2. Given an already enrolled learner, When the trainer tries to enroll the same learner again in the same course, Then the system should prevent duplicate enrollment.
+
+Priority: MUST HAVE
+Story Points: 3
+
+USER STORY 3 – Attendance Tracking
+
+As a Trainer, I want to record daily learner attendance, so that I can monitor their participation.
+
+Acceptance Criteria:
+
+1. Given an enrolled learner, When the trainer marks attendance, Then the attendance status should be saved.
+
+2. Given the attendance is recorded, When the trainer views the attendance details, Then the learner's attendance record should be displayed.
+
+Priority: SHOULD HAVE
+Story Points: 5
+
+3. MoSCoW PRIORITISATION
+
+MUST HAVE:
+- Learner Registration
+- Course Enrollment
+
+SHOULD HAVE:
+- Attendance Tracking
+
+COULD HAVE:
+- Automated Attendance Reports
+
+WON'T HAVE (In the current release):
+- AI-Based Learner Performance Prediction
+
+4. FIBONACCI STORY POINT ESTIMATION
+
+User Story                 Story Points
+Learner Registration       5
+Course Enrollment          3
+Attendance Tracking        5
+
+Total Estimated Points: 13
+
+5. SPRINT GOAL
+
+Sprint 1 Goal:
+Enable administrators to register learners and trainers to enroll registered learners into available courses.
+
+6. PRIORITISATION AND ESTIMATION JUSTIFICATION
+
+- Learner Registration is a Must Have because learner details are the foundation of the TMS.
+- Course Enrollment is a Must Have because learners need to join available courses.
+- Attendance Tracking is a Should Have because it supports training monitoring after enrollment.
+- Story Points are estimated based on development effort, complexity and uncertainty.
+
+CONCLUSION
+The TMS backlog is prioritised based on business importance, and the selected user stories are estimated using Fibonacci Story Points to support Sprint Planning.
+
+-------------
+Task 05 - Epic, Story, Bug, Task
+JIRA ISSUE TYPES – TMS EXAMPLES
+
+1. EPIC
+Definition: A large feature or module that contains multiple Stories.
+TMS Example: Learner Management.
+
+2. STORY
+Definition: A specific feature or functionality requested by the user.
+TMS Example: Register Learner.
+
+3. TASK
+Definition: A specific piece of work that needs to be completed.
+TMS Example: Create Learner Registration Form.
+
+4. BUG
+Definition: An error or problem in the application that needs to be fixed.
+TMS Example: Learner registration fails when submitting valid details.
+
+EASY WAY TO REMEMBER:
+
+Epic  – What major module are we building?
+Story – What feature does the user need?
+Task  – What work should the team do?
+Bug   – What is not working correctly?
+
+----------
+Task 06 - TMS Examples
+
+PROJECT: Training Management System
+
+==================================================
+1. EPICS
+==================================================
+
+Definition: A large feature or module that contains multiple Stories.
+
+1. Learner Management
+   - Manage learner registration, profiles and learner details.
+
+2. Course Management
+   - Manage course creation, course details and prerequisites.
+
+3. Enrollment Management
+   - Manage learner enrollment, batch allocation and enrollment status.
+
+==================================================
+2. STORIES
+==================================================
+
+Definition: A specific feature or functionality requested by the user.
+
+EPIC 1: LEARNER MANAGEMENT
+
+1. Register Learner
+   - As an administrator, I want to register new learners so that their details are stored in the system.
+
+2. View Learner Details
+   - As an administrator, I want to view learner profiles so that I can access their information.
+
+3. Update Learner Profile
+   - As an administrator, I want to update learner details so that their information remains accurate.
+
+EPIC 2: COURSE MANAGEMENT
+
+1. Create Course
+   - As an administrator, I want to create new courses so that learners can enroll in them.
+
+2. View Course Details
+   - As a learner, I want to view course information so that I can choose a suitable course.
+
+3. Update Course Details
+   - As an administrator, I want to update course information so that the latest details are available.
+
+EPIC 3: ENROLLMENT MANAGEMENT
+
+1. Enroll Learner in Course
+   - As a learner, I want to enroll in a course so that I can participate in the training.
+
+2. View Enrollment Details
+   - As an administrator, I want to view enrollment details so that I can track registered learners.
+
+3. Cancel Enrollment
+   - As a learner, I want to cancel my enrollment so that I can withdraw from a course.
+
+==================================================
+3. TASKS
+==================================================
+
+Definition: A specific piece of work that needs to be completed.
+
+EPIC 1: LEARNER MANAGEMENT
+
+1. Design Learner Registration Form.
+2. Develop Learner Profile Page.
+3. Implement Learner Details Update Functionality.
+
+EPIC 2: COURSE MANAGEMENT
+
+1. Design Course Creation Form.
+2. Develop Course Listing Page.
+3. Implement Course Update Functionality.
+
+EPIC 3: ENROLLMENT MANAGEMENT
+
+1. Design Course Enrollment Form.
+2. Develop Enrollment Details Page.
+3. Implement Enrollment Cancellation Functionality.
+
+==================================================
+4. BUGS
+==================================================
+
+Definition: An error or problem in the application that needs to be fixed.
+
+EPIC 1: LEARNER MANAGEMENT
+
+1. Learner Registration Fails When Submitting Valid Details.
+2. Learner Profile Displays Incorrect Contact Information.
+3. Updated Learner Details Are Not Saved in the Database.
+
+EPIC 2: COURSE MANAGEMENT
+
+1. Course Creation Fails When a Valid Course Name Is Entered.
+2. Course Details Are Not Displayed on the Course Page.
+3. Updated Course Information Is Not Reflected in the Listing.
+
+EPIC 3: ENROLLMENT MANAGEMENT
+
+1. Duplicate Enrollment Is Allowed for the Same Course.
+2. Enrollment Details Show an Incorrect Learner Name.
+3. Enrollment Cancellation Does Not Update the Enrollment Status.
+
+--------------
+
+Task 07 - Stories Acceptence Criteria and validate Invest Format
+
+Epic 1 – Learner Management
+
+Story 1: Register Learner
+
+DESCRIPTION
+
+As an administrator, I want to register new learners by entering their personal and contact details so that their information is stored in the TMS.
+
+Acceptance Criteria
+1. Given I am on the learner registration page, When I enter valid learner details and submit the form, Then the learner should be registered successfully.
+2. Given I am registering a learner, When I submit the form with mandatory fields left empty, Then the system should display validation messages.
+Story 2: View Learner Details
+
+DESCRIPTION
+
+As an administrator, I want to view registered learner profiles so that I can access their information whenever required.
+
+Acceptance Criteria
+1. Given learners are registered in the system, When I open the learner list, Then the system should display the available learner records.
+2. Given a learner exists in the system, When I select that learner, Then the system should display the learner's complete profile details.
+
+Epic 2 – Course Management
+
+Story 3: Create Course
+
+DESCRIPTION
+
+As an administrator, I want to create courses by entering course details so that learners can view and enroll in available courses.
+
+Acceptance Criteria
+1. Given I am on the course creation page, When I enter valid course details and submit the form, Then the course should be created successfully.
+2. Given I am creating a course, When I leave mandatory fields empty and submit the form, Then the system should display appropriate validation messages.
+Story 4: View Course Details
+
+DESCRIPTION
+
+As a learner, I want to view available courses and their details so that I can choose a suitable course.
+
+Acceptance Criteria
+1. Given courses are available in the system, When I open the course listing page, Then the system should display all available courses.
+2. Given a course exists, When I select that course, Then the system should display its name, description, duration and other relevant details.
+
+Epic 3 – Enrollment Management
+
+Story 5: Enroll Learner in Course
+
+DESCRIPTION
+
+As a learner, I want to enroll in an available course so that I can participate in the training program.
+
+Acceptance Criteria
+1. Given I am a registered learner and a course is available, When I select the course and confirm enrollment, Then the system should create my enrollment successfully.
+2. Given I am already enrolled in a course, When I attempt to enroll in the same course again, Then the system should prevent duplicate enrollment and display an appropriate message.
+Story 6: View Enrollment Details
+
+DESCRIPTION
+
+As an administrator, I want to view enrollment records so that I can track learners registered for different courses.
+
+Acceptance Criteria
+1. Given enrollment records exist, When I open the enrollment page, Then the system should display the learner name, course name and enrollment status.
+2. Given multiple enrollment records exist, When I search using a learner name, Then the system should display the matching enrollment records.
+
+INVEST CRITERIA
+
+INVEST is a checklist used to evaluate the quality of Agile User Stories.
+Letter - Meaning - What it checks
+I	Independent - Can be developed separately?
+N	Negotiable - Can implementation details be discussed?
+V	Valuable	- Does it provide user value?
+E	Estimable - Can the effort be estimated?
+S	Small	- Can it be completed within a sprint?
+T	Testable	- Can we verify its completion?
+
+Review of our 6 Stories
+Story - INVEST review
+Register Learner - Good
+View Learner Details - Good
+Create Course - Good
+View Course Details - Good
+Enroll Learner in Course - Good
+View Enrollment Details - Good
+
+------------
+
+Home Work - Tasks
+Task 4: Team Agreements
+These are the team agreements for our TMS project. You can document them in a Jira Confluence page, project document or a dedicated Jira task.
+A. Definition of Ready (DoR)
+A User Story is ready for development when:
+1. The User Story has a clear description following the As a / I want / So that format.
+2. At least two Acceptance Criteria are documented using Given–When–Then.
+3. The Story is prioritised, estimated and understood by the development team.
+B. Definition of Done (DoD)
+A User Story is considered complete when:
+1. The required functionality is implemented according to the Acceptance Criteria.
+2. All relevant test cases are executed successfully without critical defects.
+3. The code is reviewed, integrated and the functionality is demonstrated successfully.
+C. Sprint Goal
+(TMS – Sprint 1 Goal)
+
+Sprint Goal:
+
+To establish the core learner enrollment and attendance management functionalities in the Training Management System, enabling learners to enroll in courses and trainers to record and monitor attendance.
+
+This Sprint Goal connects the two Epics and gives the team one common objective.
