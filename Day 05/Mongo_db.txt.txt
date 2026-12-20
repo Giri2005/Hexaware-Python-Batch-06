@@ -1,0 +1,177 @@
+TMS_DB> db.learner_feedback.find()
+[
+  { _id: ObjectId('6b24d2ea73315391d8095e5b') },
+  {
+    _id: ObjectId('6b24d35873315391d8095e5c'),
+    learner_id: 101,
+    learner_name: 'Amit',
+    feedback: 'Trainer is good',
+    rating: 5
+  }
+]
+TMS_DB> db.createCollection("course_content")
+{ ok: 1 }
+TMS_DB> db.createCollection("learner_feedback")
+{ ok: 1 }
+TMS_DB> db.createCollection("activity log")
+{ ok: 1 }
+TMS_DB> show collections
+activity log
+course_content
+learner_feedback
+TMS_DB> db.course_content.insertOne({});
+{
+  acknowledged: true,
+  insertedId: ObjectId('6b24fee9278edf69042f6096')
+}
+TMS_DB> db.course_content.insertOne({ course_id:1, course_name:"Python",modules:["python basics,functions","oop","database"],durations:30,active:true});
+{
+  acknowledged: true,
+  insertedId: ObjectId('6b24ff74278edf69042f6097')
+}
+TMS_DB> db.activity_log.insertOne({});
+{
+  acknowledged: true,
+  insertedId: ObjectId('6b24ffb7278edf69042f6098')
+}
+TMS_DB> db.activity_log.insertOne({user_id:101,action:"course Enrolled",activity_date:new Date(),details:{course_id:1,course_name:"Python"}});
+{
+  acknowledged: true,
+  insertedId: ObjectId('6b250024278edf69042f6099')
+}
+TMS_DB> show dbs
+TMS_DB  192.00 KiB
+admin    40.00 KiB
+config   72.00 KiB
+local    64.00 KiB
+TMS_DB> db.learner_feedback.find()
+[
+  { _id: ObjectId('6b24d2ea73315391d8095e5b') },
+  {
+    _id: ObjectId('6b24d35873315391d8095e5c'),
+    learner_id: 101,
+    learner_name: 'Amit',
+    feedback: 'Trainer is good',
+    rating: 5
+  }
+]
+TMS_DB> db.learner_feedback.insertMany([{learner_id:102,learner_name:"neha",feedback:"Good explaination",rating:4},{learner_id:103,learner_name:"rahi",feedback:"Medium explaination, need more coding practice",rating:3}])
+{
+  acknowledged: true,
+  insertedIds: {
+    '0': ObjectId('6b250571278edf69042f609a'),
+    '1': ObjectId('6b250571278edf69042f609b')
+  }
+}
+TMS_DB> db.learner_feedback.find()
+[
+  { _id: ObjectId('6b24d2ea73315391d8095e5b') },
+  {
+    _id: ObjectId('6b24d35873315391d8095e5c'),
+    learner_id: 101,
+    learner_name: 'Amit',
+    feedback: 'Trainer is good',
+    rating: 5
+  },
+  {
+    _id: ObjectId('6b250571278edf69042f609a'),
+    learner_id: 102,
+    learner_name: 'neha',
+    feedback: 'Good explaination',
+    rating: 4
+  },
+  {
+    _id: ObjectId('6b250571278edf69042f609b'),
+    learner_id: 103,
+    learner_name: 'rahi',
+    feedback: 'Medium explaination, need more coding practice',
+    rating: 3
+  }
+]
+TMS_DB> db.learner_feedback.findOne({learner_id:101})
+{
+  _id: ObjectId('6b24d35873315391d8095e5c'),
+  learner_id: 101,
+  learner_name: 'Amit',
+  feedback: 'Trainer is good',
+  rating: 5
+}
+TMS_DB> db.learner_feedback.find({rating:{$gt:3}})
+[
+  {
+    _id: ObjectId('6b24d35873315391d8095e5c'),
+    learner_id: 101,
+    learner_name: 'Amit',
+    feedback: 'Trainer is good',
+    rating: 5
+  },
+  {
+    _id: ObjectId('6b250571278edf69042f609a'),
+    learner_id: 102,
+    learner_name: 'neha',
+    feedback: 'Good explaination',
+    rating: 4
+  }
+]
+TMS_DB> db.learner_feedback.updateOne({learner_id:101},{ $set:{ rating:4,feedback:"Good Training"}});
+{
+  acknowledged: true,
+  insertedId: null,
+  matchedCount: 1,
+  modifiedCount: 1,
+  upsertedCount: 0
+
+TMS_DB> db.learner_feedback.deleteOne({learner_id:103});
+{ acknowledged: true, deletedCount: 1 }
+TMS_DB> db.learner_feedback.find()
+[
+  { _id: ObjectId('6b24d2ea73315391d8095e5b') },
+  {
+    _id: ObjectId('6b24d35873315391d8095e5c'),
+    learner_id: 101,
+    learner_name: 'Amit',
+    feedback: 'Good Training',
+    rating: 4
+  },
+  {
+    _id: ObjectId('6b250571278edf69042f609a'),
+    learner_id: 102,
+    learner_name: 'neha',
+    feedback: 'Good explaination',
+    rating: 4
+  }
+]
+db.createCollection("validated_feedback",{validator:{$jsonSchema:{bsonType:"object",required:["learner_id","ratung","feedback"],properties:{learner_id:{bsonType:"int",minimum:1,maximum:5},feedback:{bsonType:"string"}}}}})
+TMS_DB> db.createCollection("validated_feedback",{validator:{$jsonSchema:{bsonType:"object",required:["learner_id","ratung","feedback"],properties:{learner_id:{bsonType:"int",minimum:1,maximum:150},feedback:{bsonType:"string"}}}}})
+MongoServerError[NamespaceExists]: namespace 'TMS_DB.validated_feedback' already exists, but with different options: { uuid: UUID("2348c1ef-3012-475f-a7e5-9e99710d3583"), validator: { $jsonSchema: { bsonType: "object", required: [ "learner_id", "ratung", "feedback" ], properties: { learner_id: { bsonType: "int", minimum: 1, maximum: 5 }, feedback: { bsonType: "string" } } } } }, requested: { validator: { $jsonSchema: { bsonType: "object", required: [ "learner_id", "ratung", "feedback" ], properties: { learner_id: { bsonType: "int", minimum: 1, maximum: 150 }, feedback: { bsonType: "string" } } } } }
+TMS_DB> db.validated_feedback.drop()
+true
+TMS_DB> db.createCollection("validated_feedback",{validator:{$jsonSchema:{bsonType:"object",required:["learner_id","ratung","feedback"],properties:{learner_id:{bsonType:"int",minimum:1,maximum:150},feedback:{bsonType:"string"}}}}})
+{ ok: 1 }
+TMS_DB> db.validated_feedback.insertOne({learner_id:NumberInt(101),rating:NumberInt(5),feedback:"Excellent Training"})
+Uncaught:
+MongoServerError: Document failed validation
+Additional information: {
+  failingDocumentId: ObjectId('6b250d53278edf69042f609d'),
+  details: {
+    operatorName: '$jsonSchema',
+    schemaRulesNotSatisfied: [
+      {
+        operatorName: 'required',
+        specifiedAs: { required: [ 'learner_id', 'ratung', 'feedback' ] },
+        missingProperties: [ 'ratung' ]
+      }
+    ]
+  }
+}
+TMS_DB> db.createCollection("validated_feedback",{validator:{$jsonSchema:{bsonType:"object",required:["learner_id","rating","feedback"],properties:{learner_id:{bsonType:"int",minimum:1,maximum:150},feedback:{bsonType:"string"}}}}})
+MongoServerError[NamespaceExists]: namespace 'TMS_DB.validated_feedback' already exists, but with different options: { uuid: UUID("7d6da3f6-68eb-43cc-84de-3454d0de2213"), validator: { $jsonSchema: { bsonType: "object", required: [ "learner_id", "ratung", "feedback" ], properties: { learner_id: { bsonType: "int", minimum: 1, maximum: 150 }, feedback: { bsonType: "string" } } } } }, requested: { validator: { $jsonSchema: { bsonType: "object", required: [ "learner_id", "rating", "feedback" ], properties: { learner_id: { bsonType: "int", minimum: 1, maximum: 150 }, feedback: { bsonType: "string" } } } } }
+TMS_DB> db.validated_feedback.drop()
+true
+TMS_DB> db.createCollection("validated_feedback",{validator:{$jsonSchema:{bsonType:"object",required:["learner_id","rating","feedback"],properties:{learner_id:{bsonType:"int",minimum:1,maximum:150},feedback:{bsonType:"string"}}}}})
+{ ok: 1 }
+TMS_DB> db.validated_feedback.insertOne({learner_id:NumberInt(101),rating:NumberInt(5),feedback:"Excellent Training"})
+{
+  acknowledged: true,
+  insertedId: ObjectId('6b250dd1278edf69042f609e')
+}
