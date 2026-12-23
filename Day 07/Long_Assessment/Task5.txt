@@ -1,0 +1,59 @@
+1. What is the difference between Linear Search and Binary Search?
+Linear Search	
+Checks elements one by one.	
+Works with unsorted data.	
+Slower for large datasets.	
+Time complexity: O(n).	
+
+Binary Search
+Checks the middle element and divides the search area.
+Requires sorted data.
+Faster for large datasets.
+Time complexity: O(log n).
+
+2. What is the difference between a JOIN and a Subquery?
+JOIN	
+Combines data from multiple tables.	
+Uses related columns to connect tables.	
+Example: Learner and Enrollment.	
+Subquery
+A query written inside another query.
+Uses the result of an inner query in the outer query.
+Example: Course fee greater than average fee.
+
+3. What is the difference between IN and EXISTS?
+IN	
+Checks whether a value matches any value returned by a subquery.	
+Compares values.	
+Example: Learner_ID IN (SELECT Learner_ID FROM Enrollment)	
+EXISTS
+Checks whether the subquery returns at least one row.
+Checks row existence.
+Example: EXISTS (SELECT 1 FROM Enrollment WHERE Enrollment.Learner_ID = Learner.Learner_ID)
+
+4. What is the purpose of MongoDB $group?
+$group is used to group documents based on a particular field and perform calculations such as:
+- $sum – Calculates total.
+- $avg – Calculates average.
+- $min – Finds minimum value.
+- $max – Finds maximum value.
+- $count – Counts documents (as an accumulator in supported MongoDB versions).
+Example:
+db.learner_feedback.aggregate([
+    {$group: {_id: "$course", Average_Rating: {$avg: "$rating"}}}
+]);
+
+This calculates the average rating for each course.
+
+5. What is the difference between Product Backlog and Sprint Backlog?
+Product Backlog	
+Contains all required project features and tasks.	
+Maintained and prioritised by the Product Owner.	
+Can change throughout the project.	
+Covers the complete product.	
+
+Sprint Backlog
+Contains selected work for the current sprint.
+Managed by the Developers during the sprint.
+Updated as the team learns more during the sprint.
+Focuses on the current sprint goal.

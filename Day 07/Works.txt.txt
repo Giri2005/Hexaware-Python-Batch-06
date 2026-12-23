@@ -1,0 +1,305 @@
+Task 01 - Learn using HandsOn (Sub Queries)
+Where
+Where In/ Not In
+Where Exists
+Select
+From
+Having
+------
+Task 02 - Subqueries HandsOn
+
+Part A – Single-row Subqueries
+Q1. Display courses whose fee is greater than the average fee of all courses.
+Q2. Find the learner(s) who have the highest age in the Learner table.
+Q3. Display assessment records where the score is greater than the overall average assessment score.
+Part B – Multi-row Subqueries: IN and NOT IN
+Q4. Display learners who have enrolled in at least one course.
+Q5. Display courses in which at least one learner has enrolled.
+Q6. Find learners who have not enrolled in any course. Use NOT EXISTS or NOT IN. Consider the NULL behaviour of NOT IN.
+Part C – EXISTS and NOT EXISTS
+Q7. Display learners for whom at least one enrollment record exists.
+Q8. Display courses for which no enrollment record exists.
+Part D – ANY and ALL
+Q9. Display courses whose fee is greater than the fee of ANY course taught in the TMS database.
+Q10. Display courses whose fee is greater than ALL other course fees.
+Part E – Nested and Correlated Subqueries
+Q11. Find learners who are enrolled in the course having the highest fee.
+Q12. Find the highest assessment score for each course using a correlated subquery.
+Q13. Find learners whose attendance count is greater than the average attendance count per learner.
+Part F – Derived Tables and CTEs
+Q14. Calculate the total enrollment count for each course using a derived table in the FROM clause, and display the course name with its enrollment count.
+Q15. Using a CTE, calculate trainer-wise batch counts and display trainers whose batch count is above the average batch count.
+--------
+
+Task : Start working on your capstone project 
+ 
+identified tables and made tables with coresspnding datatype
+ 
+------
+Find the lowest  scoring assesment
+ 
+Learners older then the average age
+ 
+Compare the Courses
+
+------
+
+1)Learners with above-average assessment scores
+2)Courses with above-average enrollment
+3)Learners with attendance above the average learner attendance
+
+------
+Practical HandsOn
+
+Part A – Equi Join
+Display learner name, learner ID, enrollment ID and enrollment date.
+Display course name, course fee and enrollment ID.
+Display batch name along with the assigned trainer name.
+Display learner name, course name and trainer name using multiple table joins.
+Part B – Self Join
+Find pairs of batches running under the same course.
+Find pairs of batches assigned to the same trainer.
+Part C – Single-row and Multi-row Subqueries
+Find courses whose fees are greater than the average course fee.
+Find learners whose age is greater than the average age of all learners.
+Find learners who have enrolled in at least one course using the IN operator.
+Find courses that have no enrollment records using NOT EXISTS.
+Part D – ANY and ALL
+Find courses whose fees are greater than the fee of at least one other course using ANY.
+Find the most expensive course using ALL.
+Part E – Nested and Correlated Subqueries
+Find learners enrolled in the highest-fee course.
+Find learners whose assessment scores are greater than the overall average assessment score.
+Find trainers handling more batches than the average number of batches per trainer.
+Bonus Challenge
+Find learners who have never attended any class.
+Hint: Use NOT EXISTS with the Enrollment and Attendance tables.
+
+-----
+
+Training Management System (TMS)
+Duration: 60 Minutes
+Technology: Python, SQL Server and MongoDB
+Database: TMS_DB
+Business Scenario
+The training institute wants to analyse learner enrollment, course fees, attendance and assessment performance.
+Complete the following tasks using the existing TMS project.
+Task 1 – Python Problem Solving (10 Minutes)
+Using a list of learner dictionaries:
+learners = [
+    {"id": 101, "name": "Amit", "score": 85},
+    {"id": 102, "name": "Bhavi", "score": 72},
+    {"id": 103, "name": "Ravi", "score": 90},
+    {"id": 104, "name": "Neha", "score": 65},
+    {"id": 105, "name": "Karan", "score": 85}
+]
+Perform these operations:
+Search for learner ID 103 using Linear Search.
+Sort learners by score in descending order.
+Find duplicate scores using a set.
+Calculate the average assessment score.
+Task 2 – SQL Server: Joins and Subqueries (25 Minutes)
+Use the existing SQL Server tables:
+Learner, Course, Trainer, Batch, Enrollment, Attendance, Assessment_Score.
+Write queries for the following:
+Display learner name, enrollment ID and enrollment date using INNER JOIN.
+Display course name and total enrollment count using JOIN and GROUP BY.
+Display batch name with trainer name using Equi Join.
+Use Self Join to find batches belonging to the same course.
+Find courses whose fees are greater than the average course fee using a single-row subquery.
+Find learners who have enrolled using IN.
+Find learners who have never enrolled using NOT EXISTS.
+Find learners whose assessment scores are greater than the overall average score.
+Find the highest-fee course using a nested subquery.
+Task 3 – MongoDB (10 Minutes)
+Use the learner_feedback collection.
+Insert these sample documents if they are not already present:
+db.learner_feedback.insertMany([
+  {learner_id:101, learner_name:"Amit", course:"Python", rating:5},
+  {learner_id:102, learner_name:"Bhavi", course:"Java", rating:4},
+  {learner_id:103, learner_name:"Ravi", course:"Python", rating:3},
+  {learner_id:104, learner_name:"Neha", course:"Java", rating:5}
+])
+Perform:
+Find all learners who gave a rating of 5 using $match.
+Calculate average rating course-wise using $group.
+Display feedback sorted by rating using $sort.
+Display only learner name, course and rating using $project.
+Task 4 – Agile and Scrum (10 Minutes)
+For the TMS project:
+Write one user story for learner attendance management.
+Write two acceptance criteria in Given/When/Then format.
+Assign a Fibonacci story point.
+Write one Sprint Goal.
+Mention two conditions that should be part of the Definition of Done.
+Task 5 – Explanation and Viva (5 Minutes)
+Answer these questions:
+What is the difference between Linear Search and Binary Search?
+What is the difference between a JOIN and a subquery?
+What is the difference between IN and EXISTS?
+What is the purpose of MongoDB $group?
+What is the difference between Product Backlog and Sprint Backlog?
+Submission Requirements
+Python file: TMS_Practice.py
+SQL file: TMS_Day1_Day7.sql
+MongoDB script: TMS_Day1_Day7.js
+Scrum answers in a document or notebook.
+Capture screenshots of successful query execution.
+Evaluation – 20 Marks
+------
+Business Scenario
+The TMS management wants to analyse learner enrollments, attendance and trainer workload. You are required to generate reports using SQL Server and MongoDB.
+Part A – SQL Server
+Database: TMS_DB
+Use the existing tables: Learner, Course, Trainer, Batch, Enrollment, Attendance and Assessment_Score.
+Write SQL queries for the following three business requirements.
+Query 1 – Highest-fee Course Enrollment Report
+Management wants to identify learners enrolled in the course with the highest fee.
+Requirements:
+Display Learner_ID and Learner_Name.
+Display Course_Name and Fee.
+Use JOIN to combine the required tables.
+Use a nested subquery to identify the highest-fee course.
+Query 2 – Above-Average Attendance Report
+Management wants to identify learners whose total present attendance is greater than the average present attendance per learner.
+Requirements:
+Display Learner_Name.
+Display total present attendance.
+Combine Learner, Enrollment and Attendance tables.
+Use a subquery to calculate the average learner-wise present attendance.
+Display only learners above that average.
+Query 3 – Trainer Workload Report
+Management wants to identify trainers handling more batches than the average number of batches assigned per trainer.
+Requirements:
+Display Trainer_ID and Trainer_Name.
+Display the total number of batches assigned.
+Combine Trainer and Batch tables.
+Use a subquery to calculate the average batch count per trainer.
+Display only trainers whose batch count is greater than the average.
+Part B – MongoDB Aggregation Pipelines
+ 
+Database: TMS_DB
+Use the existing practice collections learners and enrollments.
+Pipeline 1 – Learner Enrollment Report
+Management wants a report showing learner information along with all their enrollment details.
+Requirements:
+Use $lookup to combine learners and enrollments.
+Match learner_id in both collections.
+Store matching records in enrollment_details.
+Display learner name and enrollment details using $project.
+Pipeline 2 – Enrollment-wise Learner Details
+Management wants to see each enrollment along with the corresponding learner information.
+Requirements:
+Start with the enrollments collection.
+Use $lookup to combine it with the learners collection.
+Match learner_id in both collections.
+Use $unwind to display learner details as individual documents.
+Display enrollment ID, course name and learner name using $project.
+---------
+Sprint 1 – Development Increments
+The objective of Sprint 1 is to develop the database layer and reporting functionality of the Training Management System using SQL Server 2025 and MongoDB 8.0.
+Increment 1 – Database Design and Data Setup
+Technology: SQL Server 2025 and MongoDB 8.0
+In this increment, candidates need to design and create the database structure for the Training Management System.
+SQL Server Tasks:
+Create the TMS_DB database.
+Create the following tables:
+Learner
+Course
+Trainer
+Batch
+Enrollment
+Attendance
+Assessment_Score
+Define appropriate columns and data types.
+Apply primary keys and foreign keys.
+Apply constraints such as NOT NULL, UNIQUE, CHECK and DEFAULT wherever required.
+Insert sample records into all tables.
+Establish relationships between the tables.
+MongoDB Tasks:
+Create the TMS_DB database.
+Create the following collections:
+course_content
+learner_feedback
+activity_log
+Insert sample documents into each collection.
+Understand and implement basic CRUD operations.
+Deliverables:
+schema.sql
+seed_data.sql
+collections.js
+seed_data.js
+Increment 2 – Basic Reporting Queries
+Technology: SQL Server 2025 and MongoDB 8.0
+In this increment, candidates need to develop basic reporting functionality using SQL queries and MongoDB operations.
+SQL Server Tasks:
+Retrieve learner enrollment details.
+Display course-wise enrollment counts.
+Generate attendance reports.
+Calculate attendance percentages.
+Generate trainer-wise batch summaries.
+Generate learner assessment score reports.
+Use SQL functions such as string, date and mathematical functions.
+Use aggregate functions such as COUNT, SUM, AVG, MIN and MAX.
+Apply GROUP BY and HAVING clauses.
+Use INNER JOIN, LEFT JOIN, RIGHT JOIN and other required joins to combine information from multiple tables.
+MongoDB Tasks:
+Retrieve course content and learner feedback.
+Filter documents using $match.
+Group records using $group.
+Sort results using $sort.
+Select required fields using $project.
+Combine information from collections using $lookup.
+Use aggregation pipelines to generate basic reports.
+Deliverable:
+reports.sql
+The MongoDB reporting queries should also be maintained in the relevant JavaScript file.
+Increment 3 – Advanced Reporting
+Technology: SQL Server 2025 (Joins and Subqueries) and MongoDB 8.0 (Aggregation Pipeline and $lookup)
+In this increment, candidates need to build more advanced business reports to help management understand course utilisation, learner activity, trainer performance and learner feedback.
+SQL Server Tasks:
+Course Utilisation Report
+Display course details and the number of batches conducted for each course.
+Display total learner enrollments course-wise.
+Identify courses that have no learner enrollments.
+Use joins, GROUP BY, aggregate functions and subqueries.
+Inactive Learner Report
+Identify learners who have not enrolled in any course.
+Identify learners who are enrolled but have no attendance records.
+Display learner details and relevant enrollment information.
+Use LEFT JOIN, NOT EXISTS and subqueries.
+Trainer Performance Report
+Display trainer details and the number of batches assigned to each trainer.
+Calculate the total learners handled by each trainer.
+Calculate average assessment scores for learners associated with each trainer.
+Identify trainers whose average learner assessment score is above the overall average.
+Use multiple joins, aggregate functions and subqueries.
+MongoDB Tasks:
+Feedback Sentiment Report
+Analyse learner feedback using the learner_feedback collection.
+Calculate course-wise feedback counts and average ratings.
+Categorise feedback ratings:
+Rating 4–5: Positive
+Rating 3: Neutral
+Rating 1–2: Negative
+Display the results course-wise using aggregation pipelines.
+Activity Summary Report
+Analyse learner activities using the activity_log collection.
+Group activities by learner and activity type.
+Calculate the total number of activities performed by each learner.
+Sort learners based on their activity counts.
+Use $lookup to combine activity information with learner details.
+Deliverables:
+advanced_reports.sql
+reports.js
+Final Sprint 1 Submission
+At the end of Sprint 1, candidates must submit:
+Database creation and table structure scripts.
+SQL sample data insertion scripts.
+MongoDB collection creation and sample data scripts.
+Basic SQL reporting queries.
+Advanced SQL reporting queries.
+MongoDB aggregation pipelines for basic and advanced reports.
+Important: All scripts must be executable. Candidates should test their queries, verify the output using sample data and maintain readable comments explaining the purpose of each report.
+
+-------

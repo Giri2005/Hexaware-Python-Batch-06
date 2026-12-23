@@ -1,0 +1,24 @@
+1. User Story – Learner Attendance Management
+As an administrator, I want to record and manage learner attendance so that I can track each learner's attendance details.
+
+2. Acceptance Criteria
+Acceptance Criteria 1 – Mark Attendance
+- Given the administrator is logged into the TMS.
+- When the administrator selects a learner and marks attendance as Present or Absent.
+- Then the attendance details should be saved in the system.
+Acceptance Criteria 2 – View Attendance
+- Given attendance details are available in the system.
+- When the administrator selects a learner.
+- Then the system should display that learner's attendance records.
+
+3. Fibonacci Story Point
+Story Point: 3
+
+Note: Attendance management is a simple feature involving recording and viewing attendance.
+
+4. Sprint Goal
+To implement basic learner attendance management, allowing administrators to record and view learner attendance details.
+
+5. Definition of Done (DoD)
+1. The attendance feature should be developed and tested successfully.
+2. Attendance details should be saved correctly in the database without errors.

@@ -1,0 +1,37 @@
+1) Querying Data by Subqueries contd..	
+ 
+"Using Correlated Subqueries
+
+Demo: Using Subqueries
+
+Joins with subqueries
+
+Joins with group by
+
+Common Table Expressions (WITH) in SQL Server 2025
+
+UPDATED: the MongoDB analogue for a CTE - a named intermediate $facet/$lookup stage kept readable with pipeline variables"
+ 
+2) Window Functions	
+ 
+"ROW_NUMBER, RANK, DENSE_RANK
+
+Partitioning Data with the OVER Clause
+
+Real-world Reporting Use Cases"
+ 
+3) Transactions & ACID Properties	
+ 
+"ACID Principles
+
+BEGIN TRAN, COMMIT, ROLLBACK, SAVEPOINT
+
+Transaction Isolation Levels Overview
+
+Autocommit behaviour in SQL Server 2025
+
+UPDATED: MongoDB multi-document transactions (sessions) - when they are needed and their cost, versus SQL Server's native transaction model
+
+Practical (capstone): the enroll-a-learner transaction - the seat count update and the enrollment insert must succeed or fail together, demonstrated with a rollback"
+
+----------

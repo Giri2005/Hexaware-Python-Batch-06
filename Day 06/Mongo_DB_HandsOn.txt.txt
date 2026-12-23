@@ -1,0 +1,181 @@
+DAY 6 – MONGODB HANDS-ON
+LMS / TRAINING MANAGEMENT SYSTEM (TMS)
+======================================
+
+Database: TMS_DB
+Topic: Aggregation Pipeline and Joining Collections
+
+1. DAY 6 OBJECTIVE
+------------------
+Practise MongoDB aggregation queries for TMS reporting.
+Learn how to filter, group, sort and display selected fields.
+Understand how to combine documents from two collections using $lookup.
+
+2. COLLECTIONS USED FOR THE $LOOKUP PRACTICE
+--------------------------------------------
+learners
+enrollments
+
+The $lookup practice used learner and enrollment documents.
+Sample learner names used in the exercise included Amit, Bhavi and Ravi.
+
+3. AGGREGATION STAGES PRACTISED
+-------------------------------
+$match
+    Filters documents based on a condition.
+    It is similar to the WHERE clause in SQL.
+
+$group
+    Groups documents and performs calculations such as $sum and $avg.
+    It is similar to GROUP BY in SQL.
+
+$project
+    Displays only the required fields and can rename or calculate fields.
+
+$sort
+    Sorts the output in ascending or descending order.
+
+$lookup
+    Combines documents from another collection.
+    It is commonly used when related data is stored in separate collections.
+
+$unwind
+    Converts an array field into separate documents.
+    It is useful after $lookup when we want to display each matching document.
+
+4. BASIC AGGREGATION SYNTAX
+---------------------------
+db.collection_name.aggregate([
+    { $match: { field_name: value } },
+    { $group: { _id: "$field_name", total: { $sum: 1 } } },
+    { $sort: { total: -1 } },
+    { $project: { _id: 0, field_name: "$_id", total: 1 } }
+])
+
+5. HANDS-ON: FILTERING WITH $match
+----------------------------------
+db.learners.aggregate([
+    { $match: { learner_name: "Amit" } }
+])
+
+Purpose:
+To retrieve only the learner document that matches the given condition.
+
+6. HANDS-ON: GROUPING WITH $group
+---------------------------------
+db.enrollments.aggregate([
+    {
+        $group: {
+            _id: "$course_name",
+            total_enrollments: { $sum: 1 }
+        }
+    }
+])
+
+Purpose:
+To count the number of enrollment documents for each course.
+
+7. HANDS-ON: SORTING AND PROJECTING
+-----------------------------------
+db.enrollments.aggregate([
+    {
+        $group: {
+            _id: "$course_name",
+            total_enrollments: { $sum: 1 }
+        }
+    },
+    { $sort: { total_enrollments: -1 } },
+    {
+        $project: {
+            _id: 0,
+            course_name: "$_id",
+            total_enrollments: 1
+        }
+    }
+])
+
+Purpose:
+To show course-wise enrollment counts, with the highest count first,
+and display only the required output fields.
+
+8. HANDS-ON: JOINING COLLECTIONS USING $lookup
+-----------------------------------------------
+db.learners.aggregate([
+    {
+        $lookup: {
+            from: "enrollments",
+            localField: "learner_id",
+            foreignField: "learner_id",
+            as: "enrollment_details"
+        }
+    }
+])
+
+Purpose:
+To combine each learner document with matching enrollment documents.
+The matching field in the learners collection is learner_id.
+The matching field in the enrollments collection is also learner_id.
+
+9. HANDS-ON: $lookup WITH $unwind AND $project
+----------------------------------------------
+db.learners.aggregate([
+    {
+        $lookup: {
+            from: "enrollments",
+            localField: "learner_id",
+            foreignField: "learner_id",
+            as: "enrollment_details"
+        }
+    },
+    { $unwind: "$enrollment_details" },
+    {
+        $project: {
+            _id: 0,
+            learner_name: 1,
+            course_name: "$enrollment_details.course_name",
+            enrollment_id: "$enrollment_details.enrollment_id"
+        }
+    }
+])
+
+Purpose:
+To display learner name along with the related course and enrollment details.
+$lookup combines the matching documents.
+$unwind separates the matching array entries.
+$project displays only the required fields.
+
+10. SQL AND MONGODB CONCEPT COMPARISON
+--------------------------------------
+SQL WHERE              -> MongoDB $match
+SQL GROUP BY           -> MongoDB $group
+SQL ORDER BY           -> MongoDB $sort
+SQL SELECT columns     -> MongoDB $project
+SQL JOIN               -> MongoDB $lookup
+SQL COUNT(*)           -> MongoDB $sum: 1 (inside $group)
+
+11. DAY 6 LEARNING OUTCOME
+--------------------------
+- Practised MongoDB aggregation pipeline basics.
+- Used $match to filter documents.
+- Used $group to group documents and calculate counts.
+- Used $sort to arrange the result.
+- Used $project to display selected fields.
+- Used $lookup to combine learners and enrollments collections.
+- Used $unwind to work with the array returned by $lookup.
+- Understood how MongoDB $lookup is similar to joining tables in SQL.
+- Connected aggregation concepts to TMS reporting requirements.
+
+12. REPORTING TASKS CONNECTED TO THE TMS PROJECT
+------------------------------------------------
+The aggregation concepts practised in Day 6 support these reporting
+requirements:
+
+- Learner enrollment report.
+- Course-wise enrollment count.
+- Learner-related enrollment details.
+
+NOTE
+----
+The commands above show the hands-on aggregation patterns practised.
+Field names such as learner_name, learner_id, course_name and enrollment_id
+must match the actual field names in the documents in your MongoDB collections.
