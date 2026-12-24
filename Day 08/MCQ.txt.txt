@@ -1,0 +1,266 @@
+Training Assessment – Day 1 to Day 8
+Project: Training Management System (TMS)
+Total Questions: 50
+Total Marks: 50
+Duration: 60 Minutes
+Instructions: Select the one correct answer for each question. Each question carries 1 mark.
+Day 1 – Problem Solving and Algorithms
+Q1. Which algorithmic approach divides a problem into smaller subproblems, solves them independently and combines their results?
+A. Greedy
+->B. Divide and Conquer
+C. Brute Force
+D. Linear Search
+Q2. What is the time complexity of Linear Search in the worst case?
+A. O(1)
+B. O(log n)
+->C. O(n)
+D. O(n²)
+Q3. Which searching algorithm requires the input data to be sorted?
+A. Linear Search
+->B. Binary Search
+C. Sequential Search
+D. Brute Force Search
+Q4. Which data structure is most suitable for detecting duplicate enrollment IDs efficiently?
+A. List
+->B. Set
+C. Queue
+D. Stack
+Q5. Which algorithmic technique solves a problem by storing results of previously solved subproblems?
+A. Greedy
+B. Brute Force
+->C. Dynamic Programming
+D. Linear Search
+Q6. What is the average time complexity of Quick Sort?
+A. O(n)
+->B. O(n log n)
+C. O(n²)
+D. O(log n)
+Day 2 – Data Structures and Graph Algorithms
+Q7. Which data structure follows the FIFO principle?
+A. Stack
+->B. Queue
+C. Tree
+D. Set
+Q8. Which data structure is commonly used in Breadth-First Search (BFS)?
+A. Stack
+->B. Queue
+C. Hash Table
+D. Linked List
+Q9. What is the main purpose of a HashMap?
+A. Store elements in sorted order
+->B. Store key-value pairs for efficient lookup
+C. Store elements using FIFO
+D. Represent hierarchical data only
+Q10. Which data structure is commonly used to represent a graph?
+->A. Adjacency List
+B. Single Integer
+C. String
+D. Stack only
+Q11. Which technique is useful for finding a pair of numbers that add up to a target in a sorted array?
+->A. Two-Pointer Technique
+B. Binary Tree Traversal
+C. Dynamic Programming only
+D. Hashing only
+Q12. What is the main purpose of a Sliding Window technique?
+A. Sort an entire dataset
+->B. Process a continuous portion of data efficiently
+C. Search only in a tree
+D. Remove all duplicate records
+Day 3 – Agile and Scrum
+Q13. Who is accountable for maximizing product value in Scrum?
+A. Scrum Master
+->B. Product Owner
+C. Developer
+D. Project Sponsor
+Q14. What is the maximum duration of a Daily Scrum?
+A. 10 minutes
+->B. 15 minutes
+C. 30 minutes
+D. 60 minutes
+Q15. What does INVEST represent in Agile user stories?
+->A. Independent, Negotiable, Valuable, Estimable, Small, Testable
+B. Integrated, Necessary, Verified, Estimated, Simple, Tested
+C. Independent, New, Valuable, Easy, Small, Technical
+D. Important, Negotiable, Verified, Effective, Simple, Trackable
+Q16. Which Scrum event is used to inspect the Sprint outcome and adapt the Product Backlog?
+A. Sprint Planning
+B. Daily Scrum
+->C. Sprint Review
+D. Sprint Retrospective
+Q17. What is the purpose of the Definition of Done (DoD)?
+A. Define the project budget
+->B. Describe the quality criteria for a completed Increment
+C. Assign tasks to the Product Owner
+D. Estimate project duration
+Q18. What is the purpose of Planning Poker?
+A. Assigning employee salaries
+->B. Estimating the relative size of user stories
+C. Tracking attendance
+D. Preparing test reports
+Day 4 – Scrum Simulation and DevOps
+Q19. What is the primary purpose of Sprint Planning?
+A. Review the previous sprint only
+->B. Define the Sprint Goal and plan the work
+C. Conduct employee interviews
+D. Close the Product Backlog
+Q20. What does CI stand for in CI/CD?
+->A. Continuous Integration
+B. Code Inspection
+C. Central Installation
+D. Continuous Inspection
+Q21. What should normally happen when automated tests fail in a CI pipeline?
+A. Automatically deploy the code
+B. Ignore the failures
+->C. Stop the pipeline from progressing through the normal success path
+D. Delete the repository
+Q22. What does a Sprint Burndown Chart show?
+A. Employee attendance
+->B. Remaining work during the sprint
+C. Project expenditure only
+D. Number of developers
+Q23. What is an impediment in Scrum?
+A. A completed user story
+->B. An obstacle preventing progress
+C. A new Product Owner
+D. A sprint celebration
+Day 5 – Database Fundamentals
+Q24. Which of the following is a relational database management system?
+A. MongoDB
+->B. SQL Server
+C. Redis
+D. Cassandra
+Q25. Which SQL command is used to create a new table?
+A. INSERT
+B. UPDATE
+->C. CREATE TABLE
+D. SELECT
+Q26. What is the purpose of a Primary Key?
+A. Allow duplicate records
+->B. Uniquely identify each row
+C. Store only NULL values
+D. Create database backups
+Q27. Which normal form removes partial dependency on a composite candidate key?
+A. 1NF
+->B. 2NF
+C. 3NF
+D. 4NF
+Q28. Which SQL command removes all rows from a table without removing its table structure?
+A. DROP
+->B. TRUNCATE
+C. CREATE
+D. ALTER
+Q29. Which MongoDB command inserts multiple documents into a collection?
+A. insertOne()
+->B. insertMany()
+C. findOne()
+D. updateOne()
+Day 6 – SQL Functions, Grouping, Joins and MongoDB Aggregation
+Q30. Which SQL aggregate function counts the number of records?
+A. SUM()
+B. AVG()
+->C. COUNT()
+D. ROUND()
+Q31. Which clause filters grouped records after aggregation?
+A. WHERE
+B. ORDER BY
+->C. HAVING
+D. DISTINCT
+Q32. Which JOIN returns matching records from both tables?
+->A. INNER JOIN
+B. LEFT JOIN
+C. RIGHT JOIN
+D. CROSS JOIN
+Q33. Which JOIN returns all records from the left table and matching records from the right table?
+A. INNER JOIN
+->B. LEFT JOIN
+C. CROSS JOIN
+D. SELF JOIN
+Q34. Which MongoDB aggregation stage filters documents?
+A. $group
+B. $sort
+->C. $match
+D. $project
+Q35. What is the purpose of MongoDB $lookup?
+A. Delete documents
+->B. Join data from another collection
+C. Sort documents
+D. Rename a database
+Day 7 – Subqueries and Advanced Joins
+Q36. What is a subquery?
+->A. A query inside another SQL query
+B. A database backup
+C. A table constraint
+D. A database user
+Q37. Which operator checks whether a subquery returns at least one row?
+A. LIKE
+->B. EXISTS
+C. BETWEEN
+D. ORDER BY
+Q38. What is an equi join?
+->A. A join using equality between columns
+B. A join without a condition
+C. A join on unequal values only
+D. A join that always returns every row
+Q39. What is a self join?
+A. Joining two databases
+->B. Joining a table with itself
+C. Joining two unrelated servers
+D. Joining only primary keys
+Q40. What does the ALL operator mean in a comparison with a subquery?
+->A. The condition must be true for every returned value
+B. The condition must be true for at least one returned value
+C. The query returns all tables
+D. The query ignores NULL values automatically
+Day 8 – Correlated Subqueries, CTEs, Window Functions and Transactions
+Q41. What makes a correlated subquery different from a normal subquery?
+A. It always runs without an outer query
+->B. It references a column from the outer query
+C. It cannot use WHERE
+D. It always returns multiple rows
+Q42. Which SQL keyword is used to define a Common Table Expression?
+A. TEMP
+B. VIEW
+->C. WITH
+D. CREATE
+Q43. Which window function assigns a unique sequential number to every row?
+A. RANK()
+B. DENSE_RANK()
+->C. ROW_NUMBER()
+D. COUNT()
+Q44. What is the difference between RANK() and DENSE_RANK() when values are tied?
+->A. RANK() leaves gaps; DENSE_RANK() does not
+B. DENSE_RANK() leaves gaps; RANK() does not
+C. Both always assign unique ranks
+D. Both remove duplicate rows
+Q45. What is the purpose of PARTITION BY in a window function?
+A. Delete duplicate records
+->B. Divide rows into groups for separate calculations
+C. Create a new database
+D. Commit a transaction
+Q46. Which SQL command permanently saves the changes made within an explicit transaction?
+A. ROLLBACK
+B. DELETE
+->C. COMMIT
+D. DROP
+Q47. Which ACID property ensures that all operations in a transaction succeed together or fail together?
+A. Consistency
+->B. Atomicity
+C. Isolation
+D. Durability
+Q48. Which SQL command reverses uncommitted changes in a transaction?
+A. COMMIT
+->B. ROLLBACK
+C. UPDATE
+D. GRANT
+Q49. What does the READ COMMITTED isolation level prevent?
+->A. Reading uncommitted changes made by other transactions
+B. Reading committed data
+C. Inserting new records
+D. Creating tables
+Q50. In the TMS enrollment transaction, why should the seat update and enrollment INSERT be executed in the same transaction?
+A. To make the SQL query shorter
+->B. To ensure both operations succeed or both are rolled back
+C. To remove foreign keys
+D. To avoid using a Primary Key
+End of Assessment
+Please review all questions before submission. Each question carries one mark.

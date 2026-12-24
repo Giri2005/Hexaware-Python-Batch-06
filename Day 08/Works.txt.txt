@@ -35,3 +35,9 @@ UPDATED: MongoDB multi-document transactions (sessions) - when they are needed a
 Practical (capstone): the enroll-a-learner transaction - the seat count update and the enrollment insert must succeed or fail together, demonstrated with a rollback"
 
 ----------
+
+1) Coursewise enrollment summery
+2) Trainer wise batch summery
+3) Learner-wise average assessment score
+
+----------
