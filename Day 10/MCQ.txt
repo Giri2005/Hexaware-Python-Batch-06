@@ -1,0 +1,76 @@
+Questions
+1. When does an AFTER INSERT trigger execute?
+A. Before the INSERT statement
+->B. After the INSERT statement completes successfully
+C. Before the transaction begins
+D. Only when manually executed
+2. Which trigger type executes instead of the original DML operation?
+A. AFTER trigger
+->B. INSTEAD OF trigger
+C. DDL trigger
+D. LOGON trigger
+3. Which logical table contains newly inserted rows inside an INSERT trigger?
+A. deleted
+B. updated
+->C. inserted
+D. new_data
+4. Which logical table contains the old values during an UPDATE operation?
+A. inserted
+->B. deleted
+C. updated
+D. modified
+5. During an UPDATE operation, what do the inserted and deleted tables contain?
+A. Both contain new values
+B. Both contain old values
+->C. inserted contains new values; deleted contains old values
+D. Both remain empty
+6. During a DELETE operation, which logical table contains the deleted rows?
+A. inserted
+->B. deleted
+C. updated
+D. removed
+7. How many times does a SQL Server DML trigger execute for one DML statement affecting multiple rows?
+A. Once for each row
+->B. Once for the entire statement
+C. Only for the first row
+D. Only for the last row
+8. Which is a valid use case for a database trigger?
+A. Creating a user interface
+->B. Maintaining an audit log
+C. Designing a website
+D. Sending keyboard input
+9. Which statement about SQL Server triggers is correct?
+A. Triggers must always be called manually
+->B. Triggers execute automatically when their associated event occurs
+C. Triggers can only execute SELECT statements
+D. Triggers cannot access inserted or deleted data
+10. Which trigger type is commonly used to audit changes made to a table?
+->A. AFTER trigger
+B. SELECT trigger
+C. DISPLAY trigger
+D. FETCH trigger
+11. Which SQL Server construct is used to handle errors in a stored procedure?
+A. IF...ELSE only
+->B. TRY...CATCH
+C. GROUP BY
+D. ORDER BY
+12. Which statement explicitly raises an error in SQL Server?
+A. PRINT
+->B. THROW
+C. SELECT
+D. FETCH
+13. What is the purpose of the CATCH block in TRY...CATCH?
+->A. To execute code when an error occurs in the TRY block
+B. To execute code before the TRY block
+C. To create a database
+D. To delete a stored procedure
+14. Which function returns the error message inside a CATCH block?
+A. ERROR_NUMBER()
+->B. ERROR_MESSAGE()
+C. ERROR_DATE()
+D. ERROR_TEXT()
+15. Why should a stored procedure use transaction handling with TRY...CATCH?
+A. To make queries execute alphabetically
+->B. To help maintain data consistency and handle failures safely
+C. To remove all database constraints
+D. To avoid using primary keys

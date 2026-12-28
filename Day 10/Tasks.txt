@@ -1,0 +1,37 @@
+Day 10 – Triggers: Assignment Answers
+1. What is a database trigger?
+
+A database trigger is a special SQL object that automatically executes when an event such as INSERT, UPDATE or DELETE occurs on a table.
+
+Example: In a bank, whenever an account balance is updated, a trigger can automatically record the change in an audit table.
+
+2. Can we execute a trigger manually using EXEC?
+
+No. A trigger cannot be executed manually using EXEC. It runs automatically when its specified database event occurs.
+
+Example: When a customer places an order, the order-related trigger executes automatically.
+
+3. What is the difference between AFTER and INSTEAD OF?
+
+- AFTER Trigger: Executes after the original database operation is performed.
+- INSTEAD OF Trigger: Executes in place of the original database operation.
+
+Example: AFTER can record a completed payment, while INSTEAD OF can prevent a customer record from being deleted directly.
+
+4. Which trigger is useful for audit logging?
+
+An AFTER trigger is commonly used for audit logging because it can record successful INSERT, UPDATE and DELETE operations.
+
+Example: A hospital can maintain a history of changes made to patient records.
+
+5. What happens when an INSTEAD OF DELETE trigger executes?
+
+The original DELETE operation is replaced by the trigger's logic. The trigger can prevent deletion or perform a different action.
+
+Example: An online shopping system can prevent direct deletion of completed orders.
+
+6. Can one SQL statement affect multiple rows and fire a trigger once?
+
+Yes. In SQL Server, a DML trigger fires once per statement, even if that statement affects multiple rows.
+
+Example: If a company updates the salaries of 50 employees using one UPDATE statement, the trigger fires only once and processes all 50 affected rows.

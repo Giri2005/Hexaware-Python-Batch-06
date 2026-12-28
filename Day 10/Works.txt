@@ -1,0 +1,51 @@
+Triggers	
+ 
+"NEW:
+AFTER / INSTEAD OF triggers on INSERT, UPDATE and DELETE; row-level vs statement-level execution in SQL Server
+The inserted and deleted pseudo-tables
+Use cases: audit trail, derived-column maintenance, validation
+Trigger pitfalls - hidden logic, cascading effects, harder debugging, and when application code is the better place
+UPDATED: the MongoDB analogue - change streams for reacting to writes, and where application-level validation replaces a trigger
+Practical (capstone): trg_enrollment_audit writes every enrollment change to enrollment_audit; trg_seat_check blocks enrollment beyond batch capacity"
+ 
+Assignment Q&A	
+Incremental Capstone Development - Stage 1 Discussion	Consolidate the capstone database layer: schema, constraints, reports, views, stored procedures, cursor job and triggers in SQL 
+Server, plus collections, validation and aggregation pipelines in MongoDB.
+ 
+Incremental Capstone  Q&A	
+"Sprint 1 Review - demo the database layer against the acceptance criteria.
+Sprint 1 Retrospective and velocity calculation.
+Backlog re-prioritised after a new business requirement (course waitlist)."
+----
+Tasks
+1. Create an AFTER INSERT trigger on Course that displays a message.
+2. Create an AFTER UPDATE trigger on Trainer.
+3. Create an INSTEAD OF DELETE trigger on Course that prevents deletion.
+4. Test all three triggers.
+5. Explain the difference between AFTER and INSTEAD OF triggers.
+-----
+1. Create an AFTER UPDATE trigger on Learner.
+
+2. Display old and new city using deleted and inserted.
+
+3. Create an AFTER INSERT trigger on Course.
+
+4. Insert three courses in one statement.
+
+5. Verify that the trigger handles all three rows.
+
+6. Explain why we should avoid assuming inserted contains only one row.
+
+-----
+Trigger for Prevent Adding or Updating Invalid Course Fee
+
+-----
+Scenario: TMS learner audit
+1. Create a table named Learner_Email_Audit.
+2. Create an AFTER UPDATE trigger on Learner.
+3. Capture Learner_ID, old email and new email.
+4. Update two learners in a single SQL statement.
+5. Verify that both changes are captured.
+6. Explain how inserted and deleted work.
+Expected output:
+Learner_ID	Old_Email	New_Email
