@@ -1,0 +1,60 @@
+Views	
+ 
+"NEW:
+CREATE / ALTER / DROP VIEW
+Simple vs complex views; updatable views and WITH CHECK OPTION
+Why views are used - reporting simplification, security (hiding columns/rows), abstraction over schema change
+Practical (capstone): vw_learner_progress, vw_course_utilization, vw_trainer_load - these same views are later read from Python through pyodbc
+UPDATED: the MongoDB analogue - a saved aggregation pipeline exposed as a view via db.createView()"
+ 
+Stored Procedures & Stored Functions	
+ 
+"NEW:
+Why stored programs exist - reuse, fewer round-trips, business rules close to the data, and the trade-offs
+CREATE PROCEDURE, CREATE FUNCTION, parameters IN (default) / OUTPUT / INOUT-style via OUTPUT parameters
+Variables (DECLARE), IF / CASE, WHILE loops inside routines
+Error handling with TRY...CATCH and THROW/RAISERROR
+Scalar functions vs table-valued functions vs procedures
+Calling procedures from the client now and from Python via pyodbc cursor.execute('{CALL ...}') later
+Practical (capstone): sp_enroll_learner (validates seat availability, inserts the enrollment and updates the seat count inside one transaction), sp_generate_batch_report, fn_attendance_percentage"
+ 
+Cursors	
+ 
+"NEW:
+What a cursor is; row-by-row processing vs set-based SQL and when each is justified
+DECLARE CURSOR, OPEN, FETCH NEXT FROM, CLOSE, DEALLOCATE and the @@FETCH_STATUS loop
+Cursor inside a stored procedure with a loop and an exit condition
+Cursor pitfalls - performance cost, forgetting to close/deallocate, infinite loops
+Practical (capstone): sp_flag_low_attendance - a cursor walks every learner in a batch, computes attendance %, and inserts a counselling follow-up row for anyone below 75%"
+--------
+Task 1
+20 minutes to complete:
+
+1. Create vw_course_details showing Course ID, Course Name, Duration and Fee.
+
+2. Create vw_trainer_batches showing Trainer Name and Batch Name.
+
+3. Create vw_learner_enrollment showing learner, course and batch details.
+
+4. Alter one view to add another column.
+
+5. Execute all views and verify the results.
+
+----
+1) sp_generate_batch_report: course name,trainer name and total learners
+
+H/W 
+When a learner enrolls in a batch:
+Check whether the batch exists.
+Check whether seats are available.
+Decrease available seats.
+Insert enrollment.
+Commit both operations together.
+Roll back if an operation fails.
+
+----
+Management wants to identify every learner whose attendance is below 75% and create a counselling follow-up record.
+----
+https://drive.google.com/drive/folders/1IichAgS998Gc23MIjxGCC-10L4uD-iod?usp=drive_link
+----
+ 

@@ -1,0 +1,153 @@
+#Business Senario Questions
+CREATE OR ALTER VIEW vw_learner_progress
+AS
+SELECT
+    L.Learner_ID,
+    L.Learner_Name,
+    C.Course_Name,
+    COUNT(A.Score_ID) AS Total_Assessments,
+    AVG(CAST(A.Score AS DECIMAL(10,2))) AS Average_Score
+FROM Learner L
+JOIN Enrollment E
+    ON L.Learner_ID = E.Learner_ID
+JOIN Course C
+    ON E.Course_ID = C.Course_ID
+LEFT JOIN Assessment_Score A
+    ON E.Enrollment_ID = A.Enrollment_ID
+GROUP BY
+    L.Learner_ID,
+    L.Learner_Name,
+    C.Course_Name;
+GO
+ 
+SELECT * FROM vw_learner_progress;
+ 
+ 
+CREATE OR ALTER VIEW vw_course_utilization
+AS
+SELECT
+    C.Course_ID,
+    C.Course_Name,
+    COUNT(DISTINCT B.Batch_ID) AS Total_Batches,
+    COUNT(E.Enrollment_ID) AS Total_Enrollments
+FROM Course C
+LEFT JOIN Batch B
+    ON C.Course_ID = B.Course_ID
+LEFT JOIN Enrollment E
+    ON B.Batch_ID = E.Batch_ID
+GROUP BY
+    C.Course_ID,
+    C.Course_Name;
+GO
+ 
+SELECT * FROM vw_course_utilization;
+ 
+ 
+CREATE OR ALTER VIEW vw_trainer_load
+AS
+SELECT
+    T.Trainer_ID,
+    T.Trainer_Name,
+    COUNT(DISTINCT B.Batch_ID) AS Total_Batches,
+    COUNT(E.Enrollment_ID) AS Total_Learners
+FROM Trainer T
+LEFT JOIN Batch B
+    ON T.Trainer_ID = B.Trainer_ID
+LEFT JOIN Enrollment E
+    ON B.Batch_ID = E.Batch_ID
+GROUP BY
+    T.Trainer_ID,
+    T.Trainer_Name;
+GO
+ 
+SELECT * FROM vw_trainer_load;
+
+---------
+#Average Rating of Learners in Course Wise
+
+db.createView("vw_course_feedback","learner_feedback",[{$group:{_id:"$course",total_feedback:{$sum:1},average_rating:{$avg:"$rating"}}},{$sort:{average_rating:-1}}]);
+
+----
+----- input parameters
+ 
+CREATE OR ALTER PROCEDURE sp_get_learner_by_id
+    @Learner_ID INT
+AS
+BEGIN
+    SELECT *
+    FROM Learner
+    WHERE Learner_ID = @Learner_ID;
+END;
+GO
+ 
+Execute:
+ 
+EXEC sp_get_learner_by_id
+    @Learner_ID = 101;
+ 
+---- output parameters
+CREATE OR ALTER PROCEDURE sp_get_learner_count
+    @Total INT OUTPUT
+AS
+BEGIN
+    SELECT @Total = COUNT(*)
+    FROM Learner;
+END;
+GO
+ 
+Execute:
+ 
+DECLARE @Count INT;
+ 
+EXEC sp_get_learner_count
+    @Total = @Count OUTPUT;
+ 
+SELECT @Count AS Total_Learners;
+
+Execute:
+ 
+DECLARE @Count INT;
+ 
+EXEC sp_get_learner_count
+    @Total = @Count OUTPUT;
+ 
+SELECT @Count AS Total_Learners;
+ 
+declare @Total int;
+select @Total=count(*) from Learner;
+print @Total;
+ 
+declare @Total int;
+select @Total=count(*) from Learner;
+if @Total>4
+begin
+print 'Sufficient learner record'
+end
+else
+begin
+print 'More Learner records required'
+end;
+ 
+select Learner_Name,Age,Case when Age<18 
+then 'Minor' when Age between 18 and 30 then 'young adult'
+else 'Adult' end as Age_catagory from Learner;
+ 
+CREATE TABLE Counselling_Followup
+(
+    Followup_ID INT IDENTITY(1,1) PRIMARY KEY,
+    Enrollment_ID INT NOT NULL,
+    Learner_ID INT NOT NULL,
+    Batch_ID INT NOT NULL,
+    Attendance_Percentage DECIMAL(5,2),
+    Followup_Date DATETIME DEFAULT GETDATE(),
+    Followup_Status VARCHAR(30) DEFAULT 'Pending',
+ 
+    FOREIGN KEY (Enrollment_ID)
+        REFERENCES Enrollment(Enrollment_ID),
+ 
+    FOREIGN KEY (Learner_ID)
+        REFERENCES Learner(Learner_ID),
+ 
+    FOREIGN KEY (Batch_ID)
+        REFERENCES Batch(Batch_ID)
+);
