@@ -1,0 +1,50 @@
+====================================================================
+SET 3: INSURANCE PREMIUM BANDS - OUTPUT & EDGE CASE EXPLANATION
+====================================================================
+
+1. CONSOLE OUTPUT (8 APPLICANTS + EDGE CASES)
+--------------------------------------------
+=== Run 1: Standard Batch of 8 Valid Applicants ===
+Applicant  | Age |   BMI | BMI Band     |      Base | Final Premium
+-------------------------------------------------------------------
+Ananya     |  26 |  20.2 | Normal       | Rs.5000.00 | Rs.   5000.00
+Bala       |  32 |  28.4 | Overweight   | Rs.6500.00 | Rs.   9100.00
+Charan     |  48 |  32.1 | Obese        | Rs.8500.00 | Rs.  14675.00
+Divya      |  41 |  23.4 | Normal       | Rs.10500.00 | Rs.  10500.00
+Eshan      |  59 |  24.5 | Normal       | Rs.14000.00 | Rs.  14000.00
+Farah      |  22 |  16.5 | Underweight  | Rs.5000.00 | Rs.   5500.00
+Gopal      |  50 |  25.8 | Overweight   | Rs.8500.00 | Rs.   9775.00
+Hema       |  37 |  24.1 | Normal       | Rs.10500.00 | Rs.  13125.00
+
+Batch complete: All 8 applicants validated and priced successfully.
+
+=== Run 2: Type Conversion & Ineligibility Edge Cases ===
+Applicant  | Age |   BMI | BMI Band     |      Base | Final Premium
+-------------------------------------------------------------------
+[TYPE/VALUE ERROR] Record 'TestStr' failed: invalid literal for int() with base 10: 'twenty-five'
+Strict batch validation halted due to invalid record.
+
+Applicant  | Age |   BMI | BMI Band     |      Base | Final Premium
+-------------------------------------------------------------------
+[TYPE/VALUE ERROR] Record 'TestEmpty' failed: invalid literal for int() with base 10: ''
+Strict batch validation halted due to invalid record.
+
+Applicant  | Age |   BMI | BMI Band     |      Base | Final Premium
+-------------------------------------------------------------------
+[INELIGIBLE] TestMinor (Age 16) falls outside insurable age window (18-65).
+Strict batch validation halted due to ineligible applicant.
+
+
+2. EXPLANATION OF TYPE CONVERSION & EDGE CASES
+----------------------------------------------
+a) Non-Numeric String to Integer (`int("twenty-five")`):
+   - What the interpreter does: CPython's `int()` parser scans the string for valid base-10 digits. Upon hitting non-digit characters ('t'), it allocates and raises a `ValueError: invalid literal for int() with base 10: 'twenty-five'`.
+   - Handling: Caught via `try ... except ValueError` so the program reports the exact faulty field instead of crashing with an unhandled traceback.
+
+b) Empty String Input (`int("")`):
+   - What the interpreter does: An empty string has length 0 and no numeric characters to convert. CPython treats it the same as malformed text and raises `ValueError: invalid literal for int() with base 10: ''`.
+   - Handling: Intercepted by the same `ValueError` handler before arithmetic operations execute.
+
+c) Ineligible Applicant (`age = 16`) and `for / break / else` Behavior:
+   - In `lookup_base_premium()`, none of the guarded `case` clauses match age 16, falling through to `case _:` which returns `-1.0`.
+   - In strict batch mode, encountering `-1.0` triggers `break`, immediately exiting the `for` loop and bypassing the loop's `else` clause. The `else` block runs only when all 8 applicants complete without hitting `break`.

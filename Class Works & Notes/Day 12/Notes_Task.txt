@@ -1,0 +1,42 @@
+1. What is CPython?
+CPython is the standard, default implementation of the Python programming language. 
+It is written in the C language and acts as both a compiler (converting .py code into bytecode) 
+and a virtual machine (executing that bytecode).
+
+2. What is bytecode?
+Bytecode is an intermediate, low-level set of instructions generated when Python compiles 
+your source code. It is simpler than human-readable Python code, platform-independent, 
+and often cached in .pyc files inside a __pycache__ folder.
+
+3. What is the Python Virtual Machine (PVM)?
+The PVM is the runtime engine inside Python that reads bytecode instructions one by one 
+and executes them on your computer's CPU.
+
+4. Does Python compile source code?
+Yes. Before executing a program, Python automatically compiles your .py source code 
+into bytecode. Because this compilation happens automatically behind the scenes at 
+runtime, Python is commonly described as an interpreted language.
+
+5. What is a reference?
+A reference is a link or pointer from a variable name (or a container like a list) to 
+an actual object stored in Python's private heap memory. Variables do not hold data 
+directly; they hold references to objects.
+
+6. What happens when two variables point to the same list?
+No copy of the list is created. Both variables point to the exact same 
+list object in memory, and the list's reference count increases by 1. 
+Modifying the list through one variable (e.g., list_a.append(40)) will also 
+be visible through the other variable (list_b).
+
+7. What is reference counting?
+Reference counting is a memory management technique where every Python object 
+tracks the total number of references pointing to it. When references are added, 
+the count goes up; when references are deleted or go out of scope, the count goes down. 
+When the count hits 0, the memory is freed immediately.
+
+8. Why do we need cyclic garbage collection?
+Reference counting fails when objects reference each other in a cycle 
+(for example, a.friend = b and b.friend = a). Even if you delete a and b, 
+each object still holds a reference to the other, keeping their reference counts 
+at 1 forever. Cyclic garbage collection detects these isolated reference loops and 
+frees their memory to prevent memory leaks.

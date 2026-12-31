@@ -1,0 +1,85 @@
+Introduction	
+ 
+"Python Introduction
+
+Python Features
+
+Interpreter, bytecode and the memory model - reference counting and garbage collection
+
+Creating and Running an Application
+
+Comments, Modules & Variables
+
+CPython, pip and virtual environments (venv)
+
+PRIMARY VERSION BASELINE: Python 3.13 is used for every demo, assignment, assessment and the capstone
+
+Important features covered at foundation level: structural pattern matching (match/case), f-strings, type hints for local variable clarity
+
+Note to trainees: functional-style tools (lambda, comprehensions, itertools, functools, generators, decorators) are covered on Days 15-16 as current enterprise-standard content, not as an afterthought"
+ 
+Control Statements	
+ 
+"Data types - Numeric, Sequence, Boolean
+
+control statements: if-else, if-elif ladder, nested if
+
+match/case (structural pattern matching) as the switch-statement equivalent
+
+Loops - while, for, enhanced iteration over sequences
+
+Break, continue and the loop-else clause
+
+Operators and operator precedence; type hints for local variable clarity
+
+Scope and 'access modifiers' - the leading-underscore convention (_protected, __private/name-mangling) versus Java's private/protected/public"
+
+ 
+Install python and add to env var and restart your machine , set up one ide for python i am using v s code
+
+-----
+Practical – Python Interpreter and Memory
+Task 1: Create a Python file and run it from the terminal.
+Task 2: Use the dis module to inspect bytecode for a simple function.
+Task 3: Create a list and assign it to two different variables. Verify whether both variables refer to the same object using is.
+Task 4: Delete one reference and check whether the other reference can still access the list.
+Task 5: Import the gc module and check whether garbage collection is enabled.
+Task 6: Explain the difference between reference counting and cyclic garbage collection in your own words.
+
+------
+1. What is CPython?
+2. What is bytecode?
+3. What is the Python Virtual Machine?
+4. Does Python compile source code?
+5. What is a reference?
+6. What happens when two variables point to the same list?
+7. What is reference counting?
+8. Why do we need cyclic garbage collection?
+------
+Task 1 – Student Application
+Create student.py.
+Display:
+Student name
+Age
+Course
+Training institute
+Task 2 – Main Guard
+Create a function named display_message().
+Print "Welcome to Python Foundation".
+Call the function only when the file is executed directly.
+Task 3 – Command-Line Arguments
+Create welcome.py.
+Accept a student's name from the terminal and print:
+Welcome to Python Training, [Student Name]!
+Example:
+python welcome.py Rahul
+Expected output:
+Welcome to Python Training, Rahul!
+Task 4 – REPL Practice
+Open the Python REPL and execute:
+100 + 200
+len("Python")
+"python".upper()
+25 * 4
+-----
+

@@ -1,0 +1,62 @@
+====================================================================
+SET 2: UTILITY BILLING CALCULATOR - SAMPLE RUNS & BOUNDARY TESTS
+====================================================================
+
+1. SAMPLE CONSOLE OUTPUT (12-MONTH STATEMENT + INTERACTIVE RUN)
+---------------------------------------------------------------
+=== 12-Month Consumption Statement (Domestic | On-Time Online) ===
+Month    |  Units (kWh) |   Slab Charge | Net Bill (with Fixed & 2% Rebate)
+--------------------------------------------------------------------------
+Jan      |        95.00 | Rs.    285.00 | Rs.                        328.30
+Feb      |       100.00 | Rs.    300.00 | Rs.                        343.00
+Mar      |       101.00 | Rs.    305.00 | Rs.                        347.90
+Apr      |       160.00 | Rs.    600.00 | Rs.                        637.00
+May      |       200.00 | Rs.    800.00 | Rs.                        833.00
+Jun      |       201.00 | Rs.    807.50 | Rs.                        840.35
+Jul      |       320.00 | Rs.   1700.00 | Rs.                       1715.00
+Aug      |       400.00 | Rs.   2300.00 | Rs.                       2303.00
+Sep      |       401.00 | Rs.   2310.00 | Rs.                       2312.80
+Oct      |       460.00 | Rs.   2900.00 | Rs.                       2891.00
+Nov      |       185.00 | Rs.    725.00 | Rs.                        759.50
+Dec      |       110.00 | Rs.    350.00 | Rs.                        392.00
+
+=== Interactive Billing Counter (type 'q' at units prompt to exit) ===
+
+Enter meter units (or 'q' to quit): 201
+Consumer category (domestic / commercial / industrial): commercial
+Is payment past due date? (y/n): n
+Paying via online portal? (y/n): y
+
+  --- Electricity Bill Summary ---  
+Consumer Type     :     Commercial
+Units Consumed    :     201.00 kWh
+Energy Charges    : Rs.     807.50
+Fixed Charges     : Rs.     200.00
+Late Surcharge    : +Rs.      0.00
+Online Rebate     : -Rs.     20.15
+------------------------------------
+Total Payable     : Rs.     987.35
+------------------------------------
+
+Enter meter units (or 'q' to quit): -25
+Consumer category (domestic / commercial / industrial): domestic
+Is payment past due date? (y/n): n
+Paying via online portal? (y/n): n
+[Input Error] Meter reading cannot be negative.. Please try again.
+
+Enter meter units (or 'q' to quit): q
+Billing session closed.
+
+
+2. BOUNDARY TEST VALUES VERIFICATION (DOMESTIC CATEGORY, NO REBATE/SURCHARGE)
+------------------------------------------------------------------------------
++-------+-------------------------------------------------+---------------+--------------+----------------+
+| Units | Slab Calculation Formula                        | Energy Charge | Fixed Charge | Total Payable  |
++-------+-------------------------------------------------+---------------+--------------+----------------+
+|   100 | 100 * 3.0                                       | Rs.    300.00 | Rs.    50.00 | Rs.     350.00 |
+|   101 | (100 * 3.0) + (1 * 5.0)                         | Rs.    305.00 | Rs.    50.00 | Rs.     355.00 |
+|   200 | (100 * 3.0) + (100 * 5.0)                       | Rs.    800.00 | Rs.    50.00 | Rs.     850.00 |
+|   201 | (100 * 3.0) + (100 * 5.0) + (1 * 7.5)           | Rs.    807.50 | Rs.    50.00 | Rs.     857.50 |
+|   400 | (100 * 3.0) + (100 * 5.0) + (200 * 7.5)         | Rs.   2300.00 | Rs.    50.00 | Rs.    2350.00 |
+|   401 | (100 * 3.0) + (100 * 5.0) + (200 * 7.5) + 1*10  | Rs.   2310.00 | Rs.    50.00 | Rs.    2360.00 |
++-------+-------------------------------------------------+---------------+--------------+----------------+
